@@ -40,7 +40,8 @@ export const authorSocialLinks = {
 	'tobias berger': 'https://at.linkedin.com/in/tobias-berger-030087257/en',
 	'lotta sonntag': 'https://www.linkedin.com/in/lotta-sonntag-358b58251/',
 	'fabian ertl': 'https://www.linkedin.com/in/fabian-ertl-59bb66432/',
-	'janine jochum': 'https://ufind.univie.ac.at/de/person.html?id=1002949'
+	'janine jochum': 'https://ufind.univie.ac.at/de/person.html?id=1002949',
+	'guimei liu': 'https://guimeiliu.github.io/'
 };
 
 /* SUBMISSION SETTINGS */

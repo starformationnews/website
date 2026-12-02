@@ -1,0 +1,2008 @@
+[
+    {
+        "id": "http://arxiv.org/abs/2611.20154v2",
+        "title": "Inferring accretion bursts in intermediate-mass protostars from asteroseismic imprints",
+        "updated": "2026-11-23T12:18:28.000Z",
+        "published": "2026-11-15T17:42:48.000Z",
+        "summary": "During star formation, objects may gain the majority of their final mass through regular and intense bursts of mass accretion. For bursts of the FU Orionis-type (FUor), accretion rates can climb to $10^{-3} \\ \\text{M}_\\odot \\text{yr}^{-1}$ during short windows of time, amounting to just a few percent of the main accretion phase. To study the occurrence of such events observationally, signatures of the current accretion bursts and tracers of recent bursts are crucial. We investigate the potential to identify accretion bursts in protostars and pre-main sequence stars of intermediate mass using asteroseismology. We use the stellar structure and evolution code MESA to evolve stellar models from the protostellar seed phase of $0.01 \\ \\text{M}_\\odot$ and $1.5 \\ \\text{R}_\\odot$ up to $4.0 \\ \\text{M}_\\odot$ with a constant accretion rate of $10^{-6} \\ \\text{M}_\\odot \\text{yr}^{-1}$. A single accretion burst is initialized during the accretion phase. The stellar oscillation code GYRE is employed to compute the resulting asteroseismic properties of the models. Accretion bursts of up to $10^{-3} \\ \\text{M}_\\odot \\text{yr}^{-1}$ are sufficient to cause the convective cores of the models to recede, leaving behind a chemical trace which manifests itself in the form of quasi-periodic dips in the g-mode period spacing. This effect is strongest during the outburst, but also lingers for up to 475 years before the convective core is re-established and the dips are gone. Our experiment shows that a single accretion burst leaves an imprint in the deep interiors of protostars and pre-MS stars of intermediate mass, and that this imprint can be captured with asteroseismology. Our results are most conclusive for burst magnitudes greater than $1\\times10^{-4} \\ \\text{M}_\\odot \\text{yr}^{-1}$, corresponding to FUor-type bursts.",
+        "authors": [
+            {
+                "name": "Johannes Jørgensen"
+            },
+            {
+                "name": "Eduard Vorobyov"
+            },
+            {
+                "name": "Konstanze Zwintz"
+            },
+            {
+                "name": "Ebraheem Farag"
+            },
+            {
+                "name": "Adolfo Carvalho"
+            },
+            {
+                "name": "Jan Henneco"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.20154"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.29408v1",
+        "title": "Outflows and Young Stars in the Auriga-California Giant Molecular Cloud",
+        "updated": "2026-11-22T11:25:19.000Z",
+        "published": "2026-11-22T11:25:19.000Z",
+        "summary": "The Auriga-California Molecular Cloud (AMC) is a nearby star-forming region with a moderate level of star formation activity. Previous infrared surveys have shown that its young stellar population is concentrated along a dense filament extending north of NGC 1579. We searched for new manifestations of ongoing star formation in the AMC by identifying optical and molecular outflows, Hα emission-line stars, and young stars associated with reflection nebulae. Narrowband Hα and [SII] imaging, together with slitless spectroscopy, were obtained with the 1-m Schmidt telescope of the Byurakan Observatory. The optical data were complemented by near-infrared images from the Spitzer Enhanced Imaging Products (SEIP) and by WISE/unWISE archival data. We discovered seven new Herbig-Haro (HH) objects and outflows associated with several young stellar objects, including deeply embedded infrared sources and stars surrounded by compact reflection nebulae. Nearly all of the optical HH objects have molecular hydrogen counterparts, and several additional candidate H2 outflows without optical counterparts were identified. Particularly noteworthy is a compact region around V347 Per that appears to host at least three molecular outflows. We also present a list of newly identified Hα emission-line stars and a catalogue of stars associated with optical reflection nebulae. Both populations are concentrated primarily along the northern dark filament of the cloud. The spatial distribution of the newly identified HH objects, molecular outflows, emission-line stars, and nebulous young stars confirms that the northern filament is the principal site of ongoing star formation in the AMC. The close correspondence between the optical and molecular outflowsfurther suggests that most of their driving sources are deeply embedded Class 0/I young stellar objects.",
+        "authors": [
+            {
+                "name": "T. A. Movsessian"
+            },
+            {
+                "name": "T. Yu. Magakian"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.29408"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.16077v1",
+        "title": "Desorption of water from cosmic silicates",
+        "updated": "2026-11-11T22:35:09.000Z",
+        "published": "2026-11-11T22:35:09.000Z",
+        "summary": "Recent JWST and ALMA observations of protoplanetary disks have identified water reservoirs in the inner regions of the disks. This would provide terrestrial planets forming therein access to a water reservoir. In situ formation of water molecules on grain surfaces was proposed as one possible formation process in the PDS 70 system, but transport by small silicate particles coupled to the gas could be another mechanism. Laboratory experiments on the thermally induced desorption of water molecules from different water-containing silicates at elevated temperatures provide another possibility for the enrichment of water molecules in the inner disk. Physically and chemically bound water in silicates can be released upon annealing processes. Water that is physically bound undergoes desorption at temperatures up to 473 K. In contrast, chemically bound water in form of different silanol or Mg-OH groups in amorphous silicates or phyllosilicates, can be released at higher temperatures, ranging from 773 to 923 K. The relevant temperatures are sufficient to trigger the solid-state recrystallization of amorphous silicates to Mg-rich orthopyroxene and olivine. The existence of these crystalline silicates has been substantiated through Spitzer and JWST-MIRI observations. Based on the experimental results, we postulate that the desorption of bound hydroxyl groups may serve as a mechanism for the formation of the water reservoir at temperatures up to 900 K, much higher than the water sublimation temperature of 100 to 200 K.",
+        "authors": [
+            {
+                "name": "C. Jäger"
+            },
+            {
+                "name": "D. Köhler"
+            },
+            {
+                "name": "Th. Henning"
+            },
+            {
+                "name": "F. Langenhorst"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.16077"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.15910v1",
+        "title": "Sailing with the winds of HL Tau: the JWST view",
+        "updated": "2026-11-11T19:12:44.000Z",
+        "published": "2026-11-11T19:12:44.000Z",
+        "summary": "Studying protostellar ejections is crucial to understanding the formation of young stars and planetary systems. The Class I/II star HL Tau, with its ringed disk and prominent bipolar outflows, is a benchmark system for these studies. We provide a first overview of our Cycle 3 JWST program targeting HL Tau, focusing on the morphology and kinematics of the various wind components as well as on the water emission lines excited in the inner disk. Our observations cover the 1.66-28 $μ$m spectral range, combining NIRSpec and MIRI MRS mosaics to map the inner 10\" of the red-shifted lobe of the outflow and the base of the blue-shifted lobe. In the red-shifted lobe we observe a stratified wind of three nested layers: a fast, highly collimated atomic jet structured in a chain of eight knots and with radial velocities of 160 km/s; a wide-angle H$_2$ wind with velocities of 45 km/s exhibiting complex arc-like substructures; and a warm gas shell, of radial velocity of 35 km/s, visible in low-excitation transitions of CO ($ν$=1-0). This CO shell appears co-spatial with the CO (J=2-1) emission detected by ALMA with velocities from 3 to 25 km/s. In the first 1\" of the blue-shifted lobe we detect a similar stratification, but the jet is faster and less collimated. The observed stratification and kinematics of the flow may support a magnetically driven disk-wind scenario in which the distinct components originate in the disk at progressively larger distances from the star. However, while the external components observed in CO have the laminar and regular appearance predicted for such winds, the knots in the inner jet and the arcs in the wind could be the manifestation of a pulsed ejection mechanism. Additionally, in MIRI spectra taken at the star position we detect a forest of water lines dominated by cold-to-warm (< 500 K) gas. Their distribution suggests an extended reservoir of sublimated ices.",
+        "authors": [
+            {
+                "name": "T. Nony"
+            },
+            {
+                "name": "F. Bacciotti"
+            },
+            {
+                "name": "C. Dougados"
+            },
+            {
+                "name": "M. G. Navarro"
+            },
+            {
+                "name": "B. Nisini"
+            },
+            {
+                "name": "P. Kavanagh"
+            },
+            {
+                "name": "A. Banzatti"
+            },
+            {
+                "name": "V. Delabrosse"
+            },
+            {
+                "name": "L. Podio"
+            },
+            {
+                "name": "S. Cabrit"
+            },
+            {
+                "name": "A. Caratti o Garatti"
+            },
+            {
+                "name": "D. Coffey"
+            },
+            {
+                "name": "T. P. Ray"
+            },
+            {
+                "name": "F. Massi"
+            },
+            {
+                "name": "D. Fedele"
+            },
+            {
+                "name": "E. Whelan"
+            },
+            {
+                "name": "A. Garufi"
+            },
+            {
+                "name": "S. Antoniucci"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.15910"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.06792v1",
+        "title": "Magnetic Properties of Galactic Molecular Clouds",
+        "updated": "2026-11-04T17:11:01.000Z",
+        "published": "2026-11-04T17:11:01.000Z",
+        "summary": "The earliest studies of molecular clouds (MCs) showed scaling relations between mass and radius M$\\sim$R$^s$ with exponent s $\\approx$ 2, known as the third Larson relation. More recent CO surveys indicate 2 < s < 3 in the inner Milky Way (MW) and nearby galaxies. These observations appear consistent with the virial equilibrium (VE) of magnetically subcritical clouds, bound by the pressure Pe of the midplane ISM. The VE equations for such clouds are consistent with 2 < s < 3 for magnetically subcritical clouds, but not for magnetically critical, supercritical, or nonmagnetic clouds. We fit the subcritical VE equations to M-R trends observed in CO surveys of $\\sim$1500 clouds, with correlation coefficients 0.8 - 1. The fits indicate median mass-to-flux ratio lambda $\\approx$ 0.7, magnetic field strength Btot $\\approx$ 60$\\mathrm{μG}$, and Pe/k $\\approx$ 5 x 10$^5$ cm$^{-3}$ K in the inner MW, with lesser values in M33 and M31. For 18 MW \"bones,\" VE analysis assuming likely values of Pe also indicates subcritical values of lambda, as found from polarization observations. These results indicate that many giant molecular clouds (GMCs) are consistent with pressure-bound magnetically subcritical virial equilibrium. If so, GMCs may have low star formation efficiency (SFE) because their relatively strong fields cause filaments, clumps and cores to form slowly, while feedback and turbulence disperse them rapidly. The fields in their clumps and cores are likely weak enough to allow star-forming collapse, according to Zeeman and DCF observations, and according to MHD simulations which predict SFE $\\approx$ 0.5-2%.",
+        "authors": [
+            {
+                "name": "Philip C. Myers"
+            },
+            {
+                "name": "Ian W. Stephens"
+            },
+            {
+                "name": "Simon Coudé"
+            },
+            {
+                "name": "Nicole Karnath"
+            },
+            {
+                "name": "Howard A. Smith"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.06792"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.14632v1",
+        "title": "Observational constraints on CO sequestration and disk mass in the planet-hosting PDS 70 disk",
+        "updated": "2026-11-10T19:00:05.000Z",
+        "published": "2026-11-10T19:00:05.000Z",
+        "summary": "Exoplanets accrete gas, dust, and ice from their natal environment, setting the chemical composition of their atmospheres and interiors. The abundance of the major volatiles in disks can be used to possibly link exoplanet atmospheres to their formation location in the disk. In this work, we aim to quantify the peak CO abundance and disk mass of the PDS 70 disk, the first disk with a direct confirmation of two accreting planets in its dust cavity. We present the first detection of N$_2$H$^+$ and C$^{17}$O in this disk. The C$^{17}$O emission shows marginal statistical evidence for an azimuthal asymmetry trailing that previously seen in the continuum emission. We then compare the disk integrated fluxes of N$_2$H$^+$, CO isotopologues, and the continuum to an existing grid of thermochemical models. We find that the derived disk mass drops by a factor of $\\sim 3.4$ from $0.039^{+0.067}_{-0.018}$ M$_{\\odot}$ to $0.011^{+0.011}_{-0.006}$ M$_{\\odot}$ if the C$^{17}$O line flux is included in the fitting procedure; the quoted intervals do not include systematic uncertainties. CO on the other hand is sequestered with an effective abundance of $(4.8^{+4.3}_{-2.7} - 17^{+8}_{-8}) \\times 10^{-6}$ relative to H$_2$ in the probed disk layers after accounting for CO freeze-out and isotope selective CO photodissociation for the adopted chemical network and ionization prescription. The range in peak CO abundances reflects the uncertainty in the N$_2$H$^+$ emission, assuming either optically thin emission at 21 K or optically thick emission. Therefore, the PDS 70 planets are possibly accreting the final portion of their atmospheres from the outer disk molecular layer where CO is sequestered. Thus, CO sequestering may need to be considered when interpreting the chemical composition of planetary atmospheres.",
+        "authors": [
+            {
+                "name": "M. Leemker"
+            },
+            {
+                "name": "S. Facchini"
+            },
+            {
+                "name": "F. Zagaria"
+            },
+            {
+                "name": "K. Doi"
+            },
+            {
+                "name": "J. Bae"
+            },
+            {
+                "name": "M. Benisty"
+            },
+            {
+                "name": "H. B. Liu"
+            },
+            {
+                "name": "C. Longarini"
+            },
+            {
+                "name": "V. Pezzotta"
+            },
+            {
+                "name": "L. Rampinelli"
+            },
+            {
+                "name": "L. M. Stapper"
+            },
+            {
+                "name": "R. Teague"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.14632"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.18918v1",
+        "title": "Carbon dioxide and amorphous water ices in the debris disk around $β$ Pictoris",
+        "updated": "2026-11-13T20:20:52.000Z",
+        "published": "2026-11-13T20:20:52.000Z",
+        "summary": "The star $β$ Pictoris is orbited by a dusty debris disk, within which planet formation is occurring. The disk extends far from the star such that molecules in the outer disk should freeze. We observed the $β$ Pictoris disk in the near-infrared using the James Webb Space Telescope. The spectrum shows features due to amorphous water ice (<7% crystallinity), and carbon dioxide ice in both the $^{12}$CO$_2$ and $^{13}$CO$_2$ isotopologues. We infer that the CO$_2$ ice is intimately mixed with the water ice, at a ratio of 1:10. This implies that the ices formed in cold conditions, likely in the interstellar medium during a phase of amorphous H$_2$O-dominated formation. Frequent collisions within the debris disk are required to explain the observed uniform distribution of icy dust grains.",
+        "authors": [
+            {
+                "name": "S. K. Betti"
+            },
+            {
+                "name": "C. H. Chen"
+            },
+            {
+                "name": "C. Xie"
+            },
+            {
+                "name": "K. Worthen"
+            },
+            {
+                "name": "S. Brittain"
+            },
+            {
+                "name": "J. Najita"
+            },
+            {
+                "name": "I. Rebollido"
+            },
+            {
+                "name": "T. Beck"
+            },
+            {
+                "name": "B. T. Bolin"
+            },
+            {
+                "name": "D. Hines"
+            },
+            {
+                "name": "C. Ingebretsen"
+            },
+            {
+                "name": "C. Lisse"
+            },
+            {
+                "name": "M. D. Perrin"
+            },
+            {
+                "name": "L. Pueyo"
+            },
+            {
+                "name": "I. Wong"
+            },
+            {
+                "name": "C. Stark"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.18918"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.25871v1",
+        "title": "Neutral hydrogen in the Shapley Supercluster core II. Gas content and star formation in the filaments connecting the core",
+        "updated": "2026-11-19T10:28:05.000Z",
+        "published": "2026-11-19T10:28:05.000Z",
+        "summary": "We investigate the neutral atomic hydrogen (HI) content of galaxies across the Shapley Supercluster (SSC) at z = 0.048 by combining new deep MeerKAT L band observations of five filament pointings with archival MeerKAT Galaxy Cluster Legacy Survey observations of the supercluster core. Together with optical data from the Shapley Supercluster Survey, these observations provide a homogeneous view of galaxy evolution from the virialised cluster environment to the surrounding filaments. We compare the HI content, star formation activity, gas depletion timescales, and morphological properties of galaxies relative to the gas fraction and star forming main sequences. The global HI detection fraction increases from 30 per cent in the cluster centre to 45 per cent in the filaments. While HI detected galaxies in the cluster centre are dominated by transition zone systems, the filament population is shared nearly equally between star forming main sequence and transition zone detections, indicating ongoing environmental transformation. Their gas properties also differ: cluster galaxies exhibit progressively depleted HI reservoirs towards the red sequence, whereas filament galaxies remain primarily gas rich. Within the filaments, long HI depletion timescales exceeding the Hubble time are concentrated in specific populations, notably 71 per cent of transition zone and 57 per cent of gas rich detections, indicating the inefficient conversion of atomic gas into stars. The HI detected filament population is dominated by late type galaxies, while the underlying non detected population is primarily composed of early type systems, consistent with environmental pre processing before cluster infall.",
+        "authors": [
+            {
+                "name": "Lwandile Gwebushe"
+            },
+            {
+                "name": "Tiziana Venturi"
+            },
+            {
+                "name": "Paola Merluzzi"
+            },
+            {
+                "name": "Giovanni Busarello"
+            },
+            {
+                "name": "Oleg Smirnov"
+            },
+            {
+                "name": "Viviana Casasola"
+            },
+            {
+                "name": "Francesco La Barbera"
+            },
+            {
+                "name": "Mpati Ramatsoku"
+            },
+            {
+                "name": "James Dawson"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.CO"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.25871"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.38559v1",
+        "title": "A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation",
+        "updated": "2026-11-28T06:08:10.000Z",
+        "published": "2026-11-28T06:08:10.000Z",
+        "summary": "We present new 13CO and C18O (J=1-0) mapping observations of the Planck Galactic Cold Clump G148.04+0.11, obtained with the Argus array on the Green Bank Telescope. Using the Astrodendro algorithm, we identify seven 13CO structures that separate into two kinematically distinct velocity groups, along with four denser C18O substructures associated with only three of the 13CO clumps. Adopting a distance of 1.327 ($\\pm$0.042) kpc, we derive a total 13CO-traced mass of 651 M$_\\odot$, with Astrodendro leaf structures accounting for 280 M$_\\odot$ (43%) of this total. A virial analysis of a compact and symmetric C18O core within one of these, labelled 'b2 (core)', yields a virial ratio of 2.6 $\\pm$ 0.7, consistent with this core being marginally gravitationally bound. Comparison with 12CO data from the Exeter-FCRAO Galactic Plane Survey reveals a second, kinematically distinct velocity component along the line of sight, and we find no clear morphological correspondence between the 13CO/C18O structures and archival Herschel dust continuum or embedded-source catalogues. Together, these results suggest that G148.04+0.11 is a cold, quiescent cloud without current star formation, in which the densest clumps are close to gravitational boundedness while the lower-density structures are unbound and/or pressure confined.",
+        "authors": [
+            {
+                "name": "Larry K. Morgan"
+            },
+            {
+                "name": "David Eden"
+            },
+            {
+                "name": "Chi-Yan Law"
+            },
+            {
+                "name": "Jonathan C. Tan"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.38559"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.03559v1",
+        "title": "Episodic Protostellar Outflows: A Proper Motion Study in Serpens South",
+        "updated": "2026-11-02T18:20:02.000Z",
+        "published": "2026-11-02T18:20:02.000Z",
+        "summary": "Serpens South is a notable protostellar cluster with signatures of recent star formation, including a high protostellar fraction. Within the region, several protostars provide important mechanical feedback via outflows. We investigate the molecular outflow driven by the Class 0 protostar known as CARMA-7, which is located in the central hub of Serpens South. Two epochs of observations with the Atacama Large Millimeter/sub-millimeter Array (ALMA) with sub-arcsecond resolution capture the well-collimated, episodic outflow with distinct ejecta knots. This outflow, traced with 12CO J = 3-2 and SiO J = 8-7, appears to be mostly blueshifted to the south and redshifted to the north, with radial velocities up to at least 25 km/s. We present the first proper motion study of this outflow by comparing observations taken in 2017 and 2021. The measured proper motions trace the ejection history and refine the inferred outflow morphology. We find that proper motions of the 12CO J = 3-2 and SiO J = 8-7 knots range between 10 - 40 mas/yr, corresponding to 30-90 km/s. Using radial velocities and proper motions, we determined that the inclinations of the outflow lobes are ~60 -80 degrees relative to the line of sight. Finally, we measure ejection timescales as recent as ~10 to ~120 years, and we discuss this in the context of other known protostars with recent ejecta events.",
+        "authors": [
+            {
+                "name": "Simran Kaur"
+            },
+            {
+                "name": "Adele L. Plunkett"
+            },
+            {
+                "name": "Zhi-Yun Li"
+            },
+            {
+                "name": "Per Bjerkeli"
+            },
+            {
+                "name": "Manuel Fernandez-Lopez"
+            },
+            {
+                "name": "Jon P. Ramsey"
+            },
+            {
+                "name": "Hector G. Arce"
+            },
+            {
+                "name": "Mihika Rao"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.03559"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.04168v1",
+        "title": "The vertical distribution of molecular gas in the fourth quadrant of the Milky Way",
+        "updated": "2026-11-03T02:00:45.000Z",
+        "published": "2026-11-03T02:00:45.000Z",
+        "summary": "The vertical distribution of molecular gas in the Milky Way disk is poorly studied, especially in the 4th quadrant and the far side of the Galaxy. While surveys over 20 years ago suffered from coarse beam and non-Nyquist sampling, most of the recent surveys are limited to $|b|<1^\\circ$ and/or focus on the Northern Galactic plane. We examine the molecular gas's vertical distribution and properties in the fourth quadrant to check the impact of Galactic structure on current star formation. We mapped two arm tangent regions ($l=[329^\\circ.0,327^\\circ.0]$ for the Norma-Outer arm, and $l=[310^\\circ.0,308^\\circ.5]$ for the Scutum-Centaurus arm) with the $^{12}$CO 3-2 line using the 7-pixel LASMA receiver of the APEX 12 m telescope, covering up to $b=[-2^\\circ,+2^\\circ]$ (or $|z|\\sim200$ pc near the tangent points). The noise level of the $^{12}$CO 3-2 line is about 0.4 K [$T_{MB}$] in velocity channels of 0.5 km s$^{-1}$. The vertical distribution around the tangent regions of the spiral arm is fitted with two Gaussian components, the narrow one with an FWHM thickness of 25 pc and the wide one of about 100 pc. Two explanations are proposed: they are two sub-components of the thin disk (the narrowest tracing the spiral arm and the other the inter arms components), or they trace both thin and thick disks that show a smaller thickness when observed with CO 3-2 than when observed with CO 1-0. The latter indicates that the density distribution of the interstellar medium exhibits a steeper gradient at larger heights above the plane. Clumps in the two tangent regions are searched and divided into groups by relative height. Compared with the low relative height clumps ($|z|<50$ pc), the median relative height clumps ($50~\\mathrm{pc}<|z|<100~\\mathrm{pc}$) have lower excitation temperature and surface density, with fewer high values in the distribution. A similar tentative trend is found for the mass.",
+        "authors": [
+            {
+                "name": "L. -H. Lin"
+            },
+            {
+                "name": "F. Wyrowski"
+            },
+            {
+                "name": "S. Neupane"
+            },
+            {
+                "name": "D. Colombo"
+            },
+            {
+                "name": "K. M. Menten"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.04168"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.03570v1",
+        "title": "Chemical and dynamical evolution of prestellar cores, the dawn of star and planet formation",
+        "updated": "2026-11-02T18:24:07.000Z",
+        "published": "2026-11-02T18:24:07.000Z",
+        "summary": "Studying prestellar cores is crucial to understanding the formation of stellar and planetary systems. To date, we lack a comprehensive survey of their density and velocity structure at small scales (100-1000 au), the gas ionisation state, their lifetimes, and how these properties are influenced by the environment. A deep study into this critical stage of star formation requires a large single-dish (sub)millimetre telescope like AtLAST.",
+        "authors": [
+            {
+                "name": "Silvia Spezzano"
+            },
+            {
+                "name": "Elena Redaelli"
+            },
+            {
+                "name": "Paola Caselli"
+            },
+            {
+                "name": "Doris Arzoumanian"
+            },
+            {
+                "name": "Arnaud Belloche"
+            },
+            {
+                "name": "Doug Johnstone"
+            },
+            {
+                "name": "Tony Mroczkowski"
+            },
+            {
+                "name": "Álvaro Sánchez-Monge"
+            },
+            {
+                "name": "Olli Sipilä"
+            },
+            {
+                "name": "Sigurd S. Jensen"
+            },
+            {
+                "name": "Izaskun Jiménez-Serra"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.03570"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.08891v1",
+        "title": "Predicting Continuum Emission in Massive Star-Forming Regions with Embedded HII Regions - Dust, Free-Free, and Anomalous Microwave Emission with POLARIS",
+        "updated": "2026-11-06T02:30:58.000Z",
+        "published": "2026-11-06T02:30:58.000Z",
+        "summary": "Context: HII regions are a key stage of massive star formation, where ionizing radiation reshapes the interstellar medium. Their continuum spectra trace thermal dust, free-free emission, and anomalous microwave emission (AME). Aims: We investigate how these components evolve as an HII region expands and correlate with gas and electron column densities across spatial scales. Methods: We post-process RAMSES radiation-magnetohydrodynamical simulations of a $10^4 M_\\odot$ cloud with POLARIS. The model includes grain charging, rotational excitation and damping, radiative torques, rotational disruption, and emission from dust, ionized gas, and nano-composite grains. We compute maps and SEDs for six snapshots over $1-10^4$ GHz and analyze multi-scale correlations. Results: Ionized emission evolves from a compact, optically thick HII region to an extended, optically thin structure. Around 15 GHz, free-free emission changes from a $ν^2$ to a $ν^{-0.1}$ spectral regime as optical depth decreases, and increasingly traces electron column density. The thermal dust peak shifts from mid- to far-infrared as colder material contributes, while dust emission remains strongly correlated with total gas column density. AME peaks at 26-37 GHz and shows scale-dependent correlations with gas and electron distributions. Rotational disruption is the main dust-destruction mechanism affecting mid-infrared emission and the high-frequency AME tail. Conclusions: These continuum components provide complementary, scale-dependent diagnostics of stellar feedback. Self-consistent multi-frequency modeling is essential for interpreting surveys of star-forming clouds.",
+        "authors": [
+            {
+                "name": "Stefan Reissl"
+            },
+            {
+                "name": "Alessio Traficante"
+            },
+            {
+                "name": "Paolo Suin"
+            },
+            {
+                "name": "Alice Nucara"
+            },
+            {
+                "name": "Ralf S. Klessen"
+            },
+            {
+                "name": "Leonardo Testi"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.08891"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.02753v1",
+        "title": "The colors of protoplanetary disks - Impact of nonspherical dust particles on the polarized and total intensity colors",
+        "updated": "2026-11-02T08:38:46.000Z",
+        "published": "2026-11-02T08:38:46.000Z",
+        "summary": "Dust properties in protoplanetary disks remain poorly understood despite their central role in planet formation. Recent studies based on analyses of scattered-light images and phase functions provide promising insights into dust characterization, but the phase function alone is insufficient to constrain dust properties. Degeneracies between dust remain a major obstacle to linking observations to realistic dust models. We investigate the behavior of the disk color as a function of dust. We used MCFOST to generate synthetic scattered-light images from the visible to the near-infrared, in total and polarized intensity. We considered compact spherical grains using, irregular particles and compact and fractal aggregates using optical properties from the AggScatVIR database. Disk colors were measured from these images. For aggregates larger than the wavelength, monomer size influences color, whereas aggregate size has little effect, especially at low fractal dimensions. Polarized color is more sensitive to dust properties than total intensity color, because it combines the wavelength dependences of scattered intensity and polarization degree. Effective medium theory is reliable only for compact aggregates with small monomers, becoming inaccurate for highly porous aggregates or larger monomers. Effective albedo helps predict disk colors, but radiative transfer is needed to account for multiple scattering. For HD 100546, red optical-to-near-infrared colors exclude compact grains and organic-rich compositions but are consistent with amorphous-carbon aggregates, compact or fractal, containing large monomers. These results show that combining color measurements with polarized scattering phase functions offers a promising way to break degeneracies between dust models. Applying this approach to larger disk samples could better constrain dust properties and evolution.",
+        "authors": [
+            {
+                "name": "Maxime Roumesy"
+            },
+            {
+                "name": "Jie Ma"
+            },
+            {
+                "name": "Ryo Tazaki"
+            },
+            {
+                "name": "François Ménard"
+            },
+            {
+                "name": "Gaspard Duchêne"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.02753"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.09449v1",
+        "title": "CO gaps in cold transition disks around low-mass stars",
+        "updated": "2026-11-06T13:23:38.000Z",
+        "published": "2026-11-06T13:23:38.000Z",
+        "summary": "Transition disks with large inner dust cavities are promising targets to study planet formation, as these disks are likely hosting massive planetary companions. The structure of gas and dust inside the cavity are crucial for understanding the potential of planet formation in the regions. We investigate the structure of gas and dust in a sample of three cold, inclined transition disks around K and M stars without evidence for an inner dusty disk. We present new high-resolution ALMA Band 6 data of both 230 GHz continuum at 0.02\" (~3 au) resolution and the 12CO 2-1, 13CO 2-1, C18O 2-1 isotopologues at 0.12\" (~20 au) resolution. We analyze the radial profiles, compute the brightness temperatures, and derive estimates of the gas and dust content of the inner disk at 1 au. All three disks show dust cavities of 30-40 au in radius. The CO emission extends inside the cavity with progressively smaller CO cavity radii for the more abundant isotopologues. The 13CO brightness temperature profile is similar to that of other transition disks and full disks. No inner dust disk is detected in the ALMA continuum, consistent with the lack of near-infrared excess. Considering the accretion rates, the gas-to-dust ratio in the inner disk at 1 au is estimated to be as high as 10$^5$. No significant differences in the brightness temperature or in the gas-to-dust ratio are found between our disks and other transition disks around more luminous stars, contrary to expectations. This highlights the importance of individual-target studies through thermochemical modeling or multi-transition analyses to constrain the dust and gas structures in the cavity. The observed disk structures could be explained by super-Jovian companion on eccentric orbits, but further modeling is needed to confirm this conclusion.",
+        "authors": [
+            {
+                "name": "A. A. Rota"
+            },
+            {
+                "name": "N. van der Marel"
+            },
+            {
+                "name": "E. F. van Dishoeck"
+            },
+            {
+                "name": "T. Muto"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.09449"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.27643v1",
+        "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
+        "updated": "2026-11-20T14:07:01.000Z",
+        "published": "2026-11-20T14:07:01.000Z",
+        "summary": "Protoplanetary disks are the primary sites of planet formation. However, the direct imaging of protoplanets still embedded within their parental disks remains a significant challenge, with only a small number of confirmed detections to date and several candidates awaiting verification. We search for embedded planets in the protoplanetary disk of the young star DRTau by targeting accretion signatures from forming sub-stellar objects. Using narrow-band imaging, we observe both visible Halpha and near-infrared Paschen-beta (Pabeta) emission to identify actively accreting companions. To this end, we performed high-contrast observations of DRTau using the SHARK-VIS (0.40-0.95 micron) and SHARK-NIR (0.96-1.70 micron) imagers at the LBT. The study uses a combination of narrow-band filters to isolate accretion signatures and broad-band filters for multi-wavelength characterization in both the visible and near-infrared. Our observations recover the primary disk structures previously identified in the literature, albeit at low signal-to-noise (S/N). We identify two compact features with S/N between 6 and 13 in both narrow- and broad-band filters. The first, an elongated structure, matches previous SPHERE detections, while the second, more compact feature, is now confirmed despite its low S/N in earlier datasets. A comparison over a seven-year baseline confirms the stability of both structures. Their observed orbital motion is consistent with Keplerian rotation, potentially suggesting the presence of an undetected planetary-mass companion (few MJup) at the location of the second feature. However, our analysis does not confirm Halpha or Pabeta emission originating from localized accretion. Instead, we conclude that the observed flux is likely stellar light reflected by dust at these locations and discuss alternative mechanisms that could account for such detections.",
+        "authors": [
+            {
+                "name": "D. Mesa"
+            },
+            {
+                "name": "G. Li Causi"
+            },
+            {
+                "name": "R. Gratton"
+            },
+            {
+                "name": "E. Carolo"
+            },
+            {
+                "name": "S. Antoniucci"
+            },
+            {
+                "name": "J. Farinato"
+            },
+            {
+                "name": "L. Marafatto"
+            },
+            {
+                "name": "E. Rigliaco"
+            },
+            {
+                "name": "D. Barbato"
+            },
+            {
+                "name": "F. Battaini"
+            },
+            {
+                "name": "M. Bergomi"
+            },
+            {
+                "name": "A. Bianco"
+            },
+            {
+                "name": "P. Cerpelloni"
+            },
+            {
+                "name": "F. D'Alessio"
+            },
+            {
+                "name": "S. Desidera"
+            },
+            {
+                "name": "S. Di Filippo"
+            },
+            {
+                "name": "V. D'Orazi"
+            },
+            {
+                "name": "D. Fasano"
+            },
+            {
+                "name": "T. S. Gomes Machado"
+            },
+            {
+                "name": "D. Greggio"
+            },
+            {
+                "name": "P. Grenz"
+            },
+            {
+                "name": "F. Laudisio"
+            },
+            {
+                "name": "C. Lazzoni"
+            },
+            {
+                "name": "J. Leisenring"
+            },
+            {
+                "name": "A. Lorenzetto"
+            },
+            {
+                "name": "E. Marini"
+            },
+            {
+                "name": "L. Merli"
+            },
+            {
+                "name": "L. Mohr"
+            },
+            {
+                "name": "F. Pedichini"
+            },
+            {
+                "name": "R. Piazzesi"
+            },
+            {
+                "name": "D. Ricci"
+            },
+            {
+                "name": "K. K. R. Santhakumari"
+            },
+            {
+                "name": "R. Simonetto"
+            },
+            {
+                "name": "V. Testa"
+            },
+            {
+                "name": "G. Umbriaco"
+            },
+            {
+                "name": "P. Vaccari"
+            },
+            {
+                "name": "D. Vassallo"
+            },
+            {
+                "name": "M. C. Vega Pallauta"
+            },
+            {
+                "name": "V. Viotto"
+            },
+            {
+                "name": "A. Zurlo"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.27643"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.30158v1",
+        "title": "Shifting the snow line in protoplanetary disks by planet-induced multiple spiral shocks",
+        "updated": "2026-11-23T07:04:49.000Z",
+        "published": "2026-11-23T07:04:49.000Z",
+        "summary": "The snow line location provides important constraints on rocky planet formation. Recent magnetohydrodynamical simulations suggest that Joule heating associated with gas accretion is so inefficient that the snow line can be located inside 1 au around a solar-type star. This challenges in-situ formation of the terrestrial planets in the solar system unless other internal heating processes are present. Previous studies have proposed that spiral shocks induced by an embedded planet potentially shift the snow line outward. In this study, we investigate the impact of shock heating induced by a giant planet on the location of the snow line in two steps. First, we perform two-dimensional hydrodynamical simulations of a disk with a giant planet to model shock heating rates. We construct an empirical formula for total entropy jumps due to multiple spiral shocks interior to the planetary orbit. Second, we calculate the radial temperature profile based on the thermal balance with the modeled shock heating rates. We find that shock heating can substantially increase the disk temperature in inner regions far from the planet when the planetary mass and disk optical depth are sufficiently high. For example, assuming a fixed surface density profile and an opacity of $κ= 1~\\rm cm^2\\,g^{-1}$, a planet with one-third of Jupiter's current mass at 5 au can shift the snow line outward beyond 1 au. Our results suggest that the early formation of proto-Jupiter in the solar nebula may have enabled rocky planetesimals and protoplanets to form in the present-day terrestrial planet region without invoking additional water removal processes.",
+        "authors": [
+            {
+                "name": "Shizu Shimizu"
+            },
+            {
+                "name": "Ryosuke T. Tominaga"
+            },
+            {
+                "name": "Satoshi Okuzumi"
+            },
+            {
+                "name": "Takayuki Muto"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.30158"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.21786v1",
+        "title": "Connecting Calcium Depletion and Dust Evolution in the Rapid Accretor T28",
+        "updated": "2026-11-16T19:09:58.000Z",
+        "published": "2026-11-16T19:09:58.000Z",
+        "summary": "We present a multi-wavelength case study of the star T28 in the Chamaeleon I star-forming region and investigate the dust evolution of its highly Ca-depleted protoplanetary disk. We combine new observations from the MIKE spectrograph on the Magellan Clay Telescope with archival IRS spectrum and photometry. We constrain the optical extinction using the hydrogen column density of the region, and apply ROTFIT to obtain stellar parameters. We estimate the mass accretion rate by fitting the excess flux above the photosphere with an accretion shock model. We model the line profiles of Ca II K and H$α$ with magnetospheric accretion models to infer Ca/H abundance, while the infrared excess is modeled with irradiated accretion disk models to get disk properties. We find that T28 is a high accretor with significant Ca depletion in its accretion flows. We find that the disk is best fit with a pre-transitional model with a disk mass of 0.12 $M_{\\odot}$, where two optically thick disks are separated by a gap filled with optically thin dust extending to 16 au. This gap would not be resolved in the existing observations. T28 follows the trend of increasing depletion with increasing mass accretion rate. This trend can potentially be explained by preferential and early giant planet formation in massive disks, as suggested by recent planet formation simulations, leading to enhanced capture of refractory material in the massive disks of high accretors and thus depletion in the material reaching the star.",
+        "authors": [
+            {
+                "name": "Eylul Galimidi"
+            },
+            {
+                "name": "Nuria Calvet"
+            },
+            {
+                "name": "Marbely Micolta"
+            },
+            {
+                "name": "Antonio Frasca"
+            },
+            {
+                "name": "Ezequiel Manzo-Martinez"
+            },
+            {
+                "name": "Cesar Briceno"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.21786"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.37446v1",
+        "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
+        "updated": "2026-11-27T13:33:25.000Z",
+        "published": "2026-11-27T13:33:25.000Z",
+        "summary": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we use ALMA Band 6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression.\n  We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission.\n  Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of $M_{\\rm total}={69.4}^{+{29.9}}_{-{21.3}}\\,M_{\\odot}$. The core mass function above ${1.0}\\,M_\\odot$ has a maximum-likelihood slope of $α_{\\rm CMF} = {1.79}^{+{0.26}}_{-{0.16}}$. Para-H$_2$CO line ratios indicate warm molecular gas, with kinetic temperatures of $\\approx$81-114 K for four cores, all located in the arc-like filaments.\n  The spatial coincidence between continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters $α_{\\rm vir}$ and the warm molecular gas, indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures.",
+        "authors": [
+            {
+                "name": "F. Peißker"
+            },
+            {
+                "name": "N. Schneider"
+            },
+            {
+                "name": "S. Kabanovic"
+            },
+            {
+                "name": "S. Dannhauer"
+            },
+            {
+                "name": "Á. Sánchez-Monge"
+            },
+            {
+                "name": "R. Simon"
+            },
+            {
+                "name": "E. Bordier"
+            },
+            {
+                "name": "L. Labadie"
+            },
+            {
+                "name": "R. Grellmann"
+            },
+            {
+                "name": "C. Nagar"
+            },
+            {
+                "name": "P. Schilke"
+            },
+            {
+                "name": "M. Wiegand"
+            },
+            {
+                "name": "L. Großekathöfer"
+            },
+            {
+                "name": "N. Schmökel"
+            },
+            {
+                "name": "M. Melamed"
+            },
+            {
+                "name": "S. Pfalzner"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.37446"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.36573v1",
+        "title": "Planet formation around intermediate-mass stars. II. From dust growth and pebble accretion to giant planet populations",
+        "updated": "2026-11-26T19:00:05.000Z",
+        "published": "2026-11-26T19:00:05.000Z",
+        "summary": "Planet formation models mainly focus on solar and low-mass stars, leaving intermediate-mass stars less explored. Radial-velocity (RV) surveys show giant planet occurrence peaking around 1.7 $M_\\odot$ before declining, potentially reflecting changes in protoplanetary disk lifetimes and evolutionary pathways driven by evolving X-ray and far-ultraviolet (FUV) photoevaporation from pre-main-sequence (PMS) stars. We investigate how PMS-driven disk evolution shapes giant planet properties around 1-4 $M_\\odot$ stars, characterizing the resulting theoretical gas giant population via a systematic parameter study and comparing it with observations. Using the 1D+1D PLANETALP code, we model gas disk evolution (via viscous accretion and time-dependent X-ray/FUV photoevaporation), dust growth, pebble and gas accretion, and planet migration including thermal torques. We analyze 5400 simulations spanning 1-4 $M_\\odot$, varying metallicity, initial disk mass, viscosity, and planet formation onset. Giant planet occurrence rises from 1 to 3 $M_\\odot$, peaking near 3 $M_\\odot$, above the $\\sim$1.7 $M_\\odot$ RV peak. Although stronger X-ray/FUV emission shortens disk lifetimes with stellar mass, giant planet formation is only effectively suppressed beyond 3 $M_\\odot$, a threshold sensitive to photoevaporation prescriptions. Occurrence also increases with metallicity, matching observations. Due to thermal torques and disk evolution, most simulated giants reside beyond 5 au, limiting RV overlap and motivating direct-imaging comparisons. PMS-dependent photoevaporation centrally shapes the stellar-mass dependence of giant planet formation. Our models qualitatively reproduce the rise toward intermediate masses and subsequent steep decline; however, the peak occurs at higher masses than observed, and quantitative comparisons require population synthesis studies.",
+        "authors": [
+            {
+                "name": "María Paula Ronco"
+            },
+            {
+                "name": "Matthias R. Schreiber"
+            },
+            {
+                "name": "Octavio M. Guilera"
+            },
+            {
+                "name": "Matias Jones"
+            },
+            {
+                "name": "Eva Villaver"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.36573"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.38163v1",
+        "title": "Linear filament and nested cluster evolution tomography (LANCET). II. Hierarchical mass assembly from filamentary clouds to dense cores in G316.8",
+        "updated": "2026-11-27T19:00:07.000Z",
+        "published": "2026-11-27T19:00:07.000Z",
+        "summary": "Star cluster formation involves the hierarchical redistribution of gas from molecular clouds through dense clumps to individual cores, yet observations spanning these scales remain limited. As part of the Linear Filament and Nested Cluster Evolution Tomography (LANCET) project, we combine ALMA interferometric data with model-reconstructed total-power emission to image the massive Galactic molecular filament G316.8 at 1.3 mm. The map traces emission along the 14-pc filament while resolving thousand-au dense cores, covering an evolutionary sequence from an infrared-dark region through a high-mass star-forming region to an H II region. Using getsf, we identify 231 dense cores and separate their emission from the surrounding intercore medium. Total-power data recover extended emission and supply the foreground and background used to estimate core optical depths. Along the sequence, the cloud-to-core mass transfer efficiency increases from 0.4% to 3.1%. Including fragments identified in ACA 7 m-only data, the cloud-to-fragment efficiency rises from 0.7% to 16.5%, while the fragment-to-core efficiency falls from 55.6% to 18.7%. These efficiencies are observed mass ratios between scales. The intercore surface density at core positions on the 0.009 pc beam scale correlates with the median surface density of the same map within 0.4 pc diameter apertures (correlation coefficient 0.70, power-law index $1.24\\pm0.07$). This relation quantifies the concentration of gas toward cores and suggests that the large-scale cloud environment influences core formation through the sub-pc intercore medium.",
+        "authors": [
+            {
+                "name": "Fengwei Xu"
+            },
+            {
+                "name": "Henrik Beuther"
+            },
+            {
+                "name": "Shuting Lin"
+            },
+            {
+                "name": "Hauyu Baobab Liu"
+            },
+            {
+                "name": "Ke Wang"
+            },
+            {
+                "name": "Sihan Jiao"
+            },
+            {
+                "name": "Hao He"
+            },
+            {
+                "name": "Nicola Schneider"
+            },
+            {
+                "name": "Adam Ginsburg"
+            },
+            {
+                "name": "Qizhou Zhang"
+            },
+            {
+                "name": "Th. Henning"
+            },
+            {
+                "name": "Guido Garay"
+            },
+            {
+                "name": "Floris F. S. van der Tak"
+            },
+            {
+                "name": "C. -C. Chang"
+            },
+            {
+                "name": "Zhi-Yu Zhang"
+            },
+            {
+                "name": "Zipeng Hu"
+            },
+            {
+                "name": "Hendrik Linz"
+            },
+            {
+                "name": "F. Wyrowski"
+            },
+            {
+                "name": "Mark J. McCaughrean"
+            },
+            {
+                "name": "Keyun Su"
+            },
+            {
+                "name": "Chang-Xiang Xu"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.38163"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.35632v1",
+        "title": "Stellar parameters for ~65,000 OB Stars in the Galactic Disk from SDSS-V",
+        "updated": "2026-11-26T06:45:32.000Z",
+        "published": "2026-11-26T06:45:32.000Z",
+        "summary": "Hot, luminous stars in the Milky Way are rare, short-lived, but critical for Galactic evolution: they trace recent star formation, dominate the radiative and mechanical feedback into the interstellar medium, and are probes of the arguably least understood regime of stellar evolution. We determine physical parameters for the hot stars observed spectroscopically by SDSS-V. For each star we derive Teff, log g, extinction (A_V, R_V), the effective projected rotation vsini, and a spectrophotometric distance by jointly fitting their SDSS-V BOSS spectra and Gaia XP spectrophotometry, along with their parallax. Masses, ages, and luminosities then follow from single-star isochrones. We derive and provide these parameters for 64,613 stars from SDSS DR20 with Teff>10 kK that pass our quality cuts. We validate the stellar labels against the IACOB O-star and LAMOST surveys, as well as the SDSS-V's BOSSNet pipeline, and characterize the sample's selection function. This sample is ~100x larger than existing high-resolution spectroscopic samples of Galactic OB stars, while offering key stellar parameters, such as Teff, of comparable fidelity.",
+        "authors": [
+            {
+                "name": "Hans-Walter Rix"
+            },
+            {
+                "name": "Eleonora Zari"
+            },
+            {
+                "name": "Johanna Müller-Horn"
+            },
+            {
+                "name": "Jaime Villaseñor"
+            },
+            {
+                "name": "Marina Kounkel"
+            },
+            {
+                "name": "Conny Aerts"
+            },
+            {
+                "name": "Mojgan Aghakhanloo"
+            },
+            {
+                "name": "Andrew R. Casey"
+            },
+            {
+                "name": "José G. Fernández-Trincado"
+            },
+            {
+                "name": "Lynne A. Hillenbrand"
+            },
+            {
+                "name": "Dhanesh Krishnarao"
+            },
+            {
+                "name": "Jiadong Li"
+            },
+            {
+                "name": "José Eduardo Méndez Delgado"
+            },
+            {
+                "name": "Dante Minniti"
+            },
+            {
+                "name": "Sean Morrison"
+            },
+            {
+                "name": "Carlos G. Román-Zúñiga"
+            },
+            {
+                "name": "Abhinna Sundar Samantaray"
+            },
+            {
+                "name": "Sergio Sánchez-Sanjuán"
+            },
+            {
+                "name": "Andreas A. C. Sander"
+            },
+            {
+                "name": "Donald P. Schneider"
+            },
+            {
+                "name": "Andrew Tkachenko"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.35632"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.03808v1",
+        "title": "Galactic-Scale Distribution of 10Be and Its Implications for the Early Solar System 10Be/9Be",
+        "updated": "2026-11-02T19:00:08.000Z",
+        "published": "2026-11-02T19:00:08.000Z",
+        "summary": "Meteoritic inclusions indicate that the early Solar System contained a substantial abundance of the short-lived radionuclide 10Be. Whether it was inherited from the parent molecular cloud or requires local irradiation or late injection remains debated. Here we present the first three-dimensional simulations of a Milky Way-like disc that follow the multi-phase interstellar medium, cosmic rays (CRs), and the production and transport of 10Be by galactic CRs (GCRs) and in supernova remnants (SNRs). Nearly all 10Be is produced by GCR interactions; SNRs contribute at most about ten percent of the 10Be inherited by newly formed stars. The 10Be/9Be ratio traces the CR energy density, declining smoothly with galactocentric radius, and because stars form where supernovae inject CRs, their natal gas is CR-enriched roughly fivefold relative to the mean interstellar medium, which one-zone estimates miss. Accounting for a possibly higher Galactic star formation rate 4.6 Gyr ago, inheritance of GCR-produced 10Be can then explain the early Solar System's 10Be/9Be in our models, without late injection or local irradiation. Even when GCR-induced 10Be production in dense gas is reduced tenfold, the meteoritic value is reached in the innermost disc and missed by only a factor of a few elsewhere, so the main conclusion is robust to uncertain low-energy GCR penetration. The inferred birth radius of the Sun depends strongly on the CR diffusivity, ranging between 3 and 8 kpc, suggesting that improved modelling of low-energy CR transport could sharpen constraints on the birthplace of the Solar System.",
+        "authors": [
+            {
+                "name": "Yusuke Fujimoto"
+            },
+            {
+                "name": "Steven J. Desch"
+            },
+            {
+                "name": "Jiro Shimoda"
+            },
+            {
+                "name": "Shu-ichiro Inutsuka"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.EP",
+            "astro-ph.HE",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.03808"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.07522v1",
+        "title": "First Results from JACKS: A VLA Ammonia View of Gas Heating and Star-forming Cores in the Central Molecular Zone",
+        "updated": "2026-11-05T06:33:33.000Z",
+        "published": "2026-11-05T06:33:33.000Z",
+        "summary": "The Central Molecular Zone (CMZ) combines warm molecular gas, strong turbulence, and a star-formation rate below that expected from its dense-gas reservoir. The JVLA Ammonia C-configuration K-band Survey (JACKS) is designed to connect these environmental conditions to the thermal and kinematic structure of compact, potentially star-forming gas. JACKS follows the footprint of the ALMA Central Molecular Zone Exploration Survey (ACES) with 31 Very Large Array mosaic fields. Its K-band setup covers the metastable NH$_3$ $(1,1)$--$(5,5)$ inversion transitions, five non-metastable NH$_3$ lines, the 22-GHz H$_2$O maser transition, H64$α$ and H66$α$, and broad continuum windows. The nominal resolutions are approximately $1.5''$ ($0.06$ pc at the Galactic Centre) and $0.4$ km s$^{-1}$ for the NH$_3$ lines. We present preliminary imaging products that demonstrate water-maser self-calibration, compact and extended continuum emission, filamentary NH$_3$ structure, and complex compact sources with multiple velocity components. Tests that combine JACKS with the SWAG and HOPS ammonia surveys recover progressively larger angular scales. These early products establish the survey's ability to connect core-scale gas heating and kinematics to the cloud-scale CMZ environment; quantitative temperature, opacity, and core-population measurements will follow from the uniformly reduced data set.",
+        "authors": [
+            {
+                "name": "Xu Zhang"
+            },
+            {
+                "name": "Xing Lu"
+            },
+            {
+                "name": "Elisabeth A. C. Mills"
+            },
+            {
+                "name": "Qizhou Zhang"
+            },
+            {
+                "name": "Daniel L. Walker"
+            },
+            {
+                "name": "Natalie O. Butterfield"
+            },
+            {
+                "name": "Namitha Issac"
+            },
+            {
+                "name": "Annika Schmiedeke"
+            },
+            {
+                "name": "Suinan Zhang"
+            },
+            {
+                "name": "JACKS collaborations"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.07522"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.20967v1",
+        "title": "The Interplay of Stellar Feedback and Gravity in the Wat01-S208 Star-forming Complex",
+        "updated": "2026-11-16T12:08:53.000Z",
+        "published": "2026-11-16T12:08:53.000Z",
+        "summary": "To investigate the processes governing clustered star formation, we present a multi-wavelength study of the star-forming complex hosting clusters Waterloo 01 and [BDS2003]64 in Sh 2-208. Both clusters exhibit elongated morphologies, with radii of $\\sim1.5$ and $\\sim0.9$ pc, respectively, and are located at a common distance of $\\sim3.5$ kpc. Wat01 displays hierarchical structure ($Q=0.6$) and signature of mass segregation ($Γ_{\\rm MSR}=1.5\\pm0.6$). Its relaxation time, comparable to or longer than its age, suggests that the observed segregation may have a primordial contribution. The mass function follows a single power law, $Γ=-1.62\\pm0.15$, over $\\sim0.7$-$19.6$ M$_\\odot$. Molecular-line observations reveal distinct velocity components associated with S208 and Wat01, indicating different molecular environments within the complex. Wat01 is strongly shaped by massive-star feedback, with an evacuated cavity, surrounding shell, and compressed globules consistent with an expanding HII region; feedback may have promoted localized star formation, although a direct causal connection cannot be established. In contrast, Herschel data uncover a hub-filament system (HFS) in S208, with the central hub associated with BDS64 and the HII region powered by 'S1'. The filaments remain relatively well-preserved, indicating that gravity continues to play an important role in assembling dense gas toward the hub and in clustered star formation, even as feedback begins to affect the immediate surroundings. Overall, this complex illustrates the coexistence of feedback-processed and comparatively less-disrupted star-forming environments, highlighting the evolving interplay between stellar feedback and gravity in clustered star formation.",
+        "authors": [
+            {
+                "name": "Harmeen Kaur"
+            },
+            {
+                "name": "Saurabh Sharma"
+            },
+            {
+                "name": "Lokesh K. Dewangan"
+            },
+            {
+                "name": "Devendra K. Ojha"
+            },
+            {
+                "name": "Alok Durgapal"
+            },
+            {
+                "name": "Bhuwan C. Bhatt"
+            },
+            {
+                "name": "Aayushi Verma"
+            },
+            {
+                "name": "Tarak Chand"
+            },
+            {
+                "name": "Kartik Gokhe"
+            },
+            {
+                "name": "Mamta"
+            },
+            {
+                "name": "Manojit Chakraborty"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.20967"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.35575v1",
+        "title": "A Census of $^{13}$CO-traced Molecular Cloud Structures with Distances in the Northern Galactic Plane",
+        "updated": "2026-11-26T05:30:29.000Z",
+        "published": "2026-11-26T05:30:29.000Z",
+        "summary": "We present a systematic census of $^{13}$CO-traced molecular cloud (MC) structures toward the northern Galactic plane, based on the MWISP DR1. Given the optically thin nature of the $^{13}$CO line (<$τ$>~0.4) and its relatively simple position-position-velocity ($\\text{p}$-$\\text{p}$-$v_{\\mathrm{LSR}}$) structure, we combine Gaussian decomposition with a clustering algorithm to construct a catalog of over 30,000 MC structure samples. The approach effectively mitigates severe line-of-sight projection confusion in velocity-crowded regions, particularly toward the inner Galaxy. To anchor these clouds in three-dimensional (3D) space, we develop a novel distance-determination pipeline that integrates the BEEP method, the CU-JADE multi-jump detection algorithm, and high-precision Gaia DR3 parallaxes. We performed distance measurements for approximately 3,600 MCs, and successfully derived distances for 1,751 of them. This analysis provides a comprehensive, extinction-parallax-based distance catalog for both MCs and giant cloud complexes across the northern Galactic plane. The distance uncertainties, quantified by the error propagation, establish the <1 kpc cloud sample as a gold standard, while confirming the robustness of structures out to 2 kpc. The distance-resolved MC catalog reveals rich substructures within 2 kpc of the Sun, including large-scale cavities and spurs that trace the hierarchical complexity of the Galactic molecular gas. Our results suggest that Galactic rotation and massive stellar feedback jointly sculpt the gaseous disk and may regulate star formation. Combining multi-survey data with advanced clustering and distance-determination pipelines enables robust 3D mapping of MCs across the full four-dimensional parameter space of ($l, b, v_{\\rm LSR}, d$), laying the foundation for studies of MC properties, cloud kinematics, and Galactic structure.",
+        "authors": [
+            {
+                "name": "Shiyu Zhang"
+            },
+            {
+                "name": "Yang Su"
+            },
+            {
+                "name": "Xuepeng Chen"
+            },
+            {
+                "name": "Ji Yang"
+            },
+            {
+                "name": "Qing-Zeng Yan"
+            },
+            {
+                "name": "Juan Mei"
+            },
+            {
+                "name": "Min Fang"
+            },
+            {
+                "name": "Yan Sun"
+            },
+            {
+                "name": "Shaobo Zhang"
+            },
+            {
+                "name": "Miaomiao Zhang"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.35575"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.36694v1",
+        "title": "Collapsing clouds need not look virial: a cautionary note on differential virial analysis",
+        "updated": "2026-11-26T22:22:51.000Z",
+        "published": "2026-11-26T22:22:51.000Z",
+        "summary": "The dynamical state of molecular clouds is much debated. A key question is whether star-formation proceeds as a result of localised collapse within a globally stable cloud, or due to different centers of collapse within a globally unstable cloud. The virial ratio, $α_{\\mathrm{vir}}$, is often used to quantify their stability. However, in practice, interpretation of linewidths, coupled with observational uncertainties makes the {usage} of $α_{\\mathrm{vir}}$ problematic. A new technique, known as Differential Virial Analysis (DVA), aims to combat this by tracing the differential change in $α_{\\mathrm{vir}}$ as a function of surface density, $Σ$. Proponents of this analysis argue that a stable cloud exhibits an $α_{\\mathrm{vir}}$ increasing with $Σ$ mimicking a hook shape, while unstable clouds exhibit flat $α_{\\mathrm{vir}} - Σ$ profiles. This method is supposed to distinguish qualitatively between stable versus collapsing systems. We test this method on three realisations of an initially subvirial, collapsing 1000 $M_\\odot$ cloud, which evolve just over one free-fall time. In spite of this, we see that the early stages of the cloud's evolution mimic the characteristic ''hook'' shape for $α_{\\mathrm{vir}} - Σ$ attributed to global stability. As the collapse proceeds, their $α_{\\mathrm{vir}}-Σ$ profiles transition to approximately flat. Since the evolution of our cloud cannot be attributed to the transition from a hydrostatic to a collapsing system, we argue DVA cannot be taken as a tool to distinguish the inferred dynamical state of molecular clouds. Instead, we suggest it can be used meaningfully in the quantification of the evolutionary state of molecular clouds.",
+        "authors": [
+            {
+                "name": "Katerina Sophia Klos"
+            },
+            {
+                "name": "Javier Ballesteros-Paredes"
+            },
+            {
+                "name": "Manuel Zamora-Avilés"
+            },
+            {
+                "name": "Fabian Quesada-Zúñiga"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.36694"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.38452v1",
+        "title": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks",
+        "updated": "2026-11-28T02:45:01.000Z",
+        "published": "2026-11-28T02:45:01.000Z",
+        "summary": "Polycyclic aromatic hydrocarbons (PAHs) are ubiquitous carbonaceous species in the interstellar medium (ISM) that have been elusive in low-mass protoplanetary disks. In higher-mass protoplanetary disks, they are widely used as diagnostics of disk surface chemistry, UV processing, and ionization structure. Recent James Webb Space Telescope (JWST) observations have begun detecting PAHs in edge-on protoplanetary disks around T Tauri stars. Using NIRSpec and MIRI IFU observations from the JEDIce survey, we analyze near- and mid-infrared emission features commonly attributed to PAHs. We investigate the spatial distribution of PAHs in these edge-on disks utilizing band ratios (i.e., 3.3/11.3 $μ$m, 11.3/7.7 $μ$m, and 3.4/3.3 $μ$m) to constrain PAH representative sizes, ionization, and the aliphatic fraction ($η_{\\rm ali}$). PAHs are detected toward 3 out of 6 disks in our sample, whose band ratios have constrained their sizes to $\\approx$30-100 $N_{\\rm C}$, with ionization fractions typically lower than 50% and $η_{\\rm ali}$ above typical ISM processing levels of 4-6%. Towards two systems, Oph 163131 and ESO H$α$ 574, the central position seems devoid of PAH emission in contrast to further radii, likely due to shielding. Including these targets, we have roughly doubled the detections of PAHs around T Tauri stars and have shown through the combination of edge-on disks and JWST constraints on gas excitation and ice composition, PAHs emerge as a powerful diagnostic of radiation-driven evolution, ionization balance, and the processing of aromatic carbon during planet formation supporting the inheritance of interstellar carbonaceous material as seen in the $ρ$ Oph disks.",
+        "authors": [
+            {
+                "name": "Charles Mentzer"
+            },
+            {
+                "name": "Daniel Harsono"
+            },
+            {
+                "name": "Jennifer B. Bergner"
+            },
+            {
+                "name": "Emmanuel Dartois"
+            },
+            {
+                "name": "Jennifer A. Noble"
+            },
+            {
+                "name": "Zhi-Yun Li"
+            },
+            {
+                "name": "Korash Assani"
+            },
+            {
+                "name": "Maria Drozdovskaya"
+            },
+            {
+                "name": "Mayank Narang"
+            },
+            {
+                "name": "Yao-Lun Yang"
+            },
+            {
+                "name": "Melissa McClure"
+            },
+            {
+                "name": "Lukas Welzel"
+            },
+            {
+                "name": "Will E. Thompson"
+            },
+            {
+                "name": "Julia C. Santos"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.EP",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.38452"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.39200v1",
+        "title": "Testing star formation models through compression and expansion with a local deforming patch",
+        "updated": "2026-11-29T01:10:18.000Z",
+        "published": "2026-11-29T01:10:18.000Z",
+        "summary": "We use the deforming-box method of Mosqueira (1996) to follow a stratified patch of a galactic disk through compression--expansion cycles, with ideal magnetohydrodynamics (MHD), cooling, self-gravity, star-cluster formation, far-ultraviolet heating and supernova feedback. In a validation test, a single patch reproduces a domain of 16 periodic copies at the same resolution and timestep, and runs 15.6 times faster. Starting from a common state, we compress the patch to half its radial width and return it to its original width over 20, 50 or 100 Myr. We compare all three cycling runs to one uncompressed control. Over the complete passages, the cycling runs form 37$\\%$ less, 202$\\%$ more and 29$\\%$ more stellar mass than the control over the same intervals. We evaluate the Kennicutt--Schmidt (KS) relation and the vertically integrated pressure-regulated, feedback-modulated (PRFM) prescription on each simulated history and compare each prediction with the stellar mass formed in the same run. The prescriptions underestimate the stellar mass formed in all four runs and how it varies among the cycling runs. Developing a physical compression--expansion scaling is left to future work.",
+        "authors": [
+            {
+                "name": "Ignacio Mosqueira"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.39200"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.07092v1",
+        "title": "Feedback-Driven Star Formation and YSO Distribution around H II Regions Sh2-140 and Sh2-145",
+        "updated": "2026-11-04T19:54:40.000Z",
+        "published": "2026-11-04T19:54:40.000Z",
+        "summary": "OB2 associations are ideal sites for studying various star-formation processes. Here, we study the region containing the bright-rimmed cloud (BRC) 44 and the dark cloud LDN 1204, which lies between two H II regions, Sh2-140 and Sh2-145. The region is a part of a larger Cepheus OB2 association. Our previous study on BRC 44 suggests a scenario of triggered star formation through radiative feedback. Using the infrared data from the Spitzer Space Telescope and the Wide-field Infrared Survey Explorer, we find a spatial correlation between the locations of massive stars and the distribution of young stellar objects, indicating a possible sequential pattern of star formation across the region. These results indicate the role of massive-star feedback in shaping the star-formation history of the complex",
+        "authors": [
+            {
+                "name": "C Rishi"
+            },
+            {
+                "name": "Neelam Panwar"
+            },
+            {
+                "name": "Ajay Kumar Singh"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.07092"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.03613v1",
+        "title": "The Giant Planet Mass Function Across Stellar Mass and Metallicity: Massive Stars Make Massive Planets",
+        "updated": "2026-11-02T18:47:54.000Z",
+        "published": "2026-11-02T18:47:54.000Z",
+        "summary": "Although giant planet occurrence correlates with stellar mass and metallicity, it remains unclear whether these properties also shape the companion mass distribution. We investigate this question using 719 FGKM stars from the California Legacy Survey and companion true-mass constraints from radial velocities and Hipparcos-Gaia astrometry. Our hierarchical occurrence analysis accounts for survey completeness and companion parameter uncertainties over giant planet and brown dwarf masses of M_c=0.4-50 M_Jup and semi-major axes of a=0.1-10 AU. We find that, compared to the rate among our full sample of 0.19 +/- 0.02 planets per star in this interval, giant planet occurrence is significantly enhanced around stars with high mass (M_star>1 M_sun; 0.39 (+0.06/-0.05) planets per star) and high metallicity ([Fe/H]>0.0; 0.30 (+0.04/-0.03) planets per star). We find evidence at the 2-3 sigma level that the planet mass function shape varies with stellar mass, with higher characteristic planet masses around stars with M_star>1 M_sun than around lower-mass hosts, based on differences in both the CDFs of fitted models and constraints on model shape parameters. For the full sample, occurrence declines above a few Jupiter masses and is consistent with either a plateau below ~3 M_Jup or a peak near 1-2 M_Jup. The brown dwarf desert begins at a companion-to-host mass ratio of 0.013-0.02. These results suggest that stellar properties influence not only the frequency of giant companions but also their characteristic masses. Within the core accretion framework, this shift could reflect larger gas reservoirs around more massive stars or earlier core formation in metal-rich disks, allowing greater gas accretion before disk dispersal.",
+        "authors": [
+            {
+                "name": "Judah Van Zandt"
+            },
+            {
+                "name": "Brendan Bowler"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.03613"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.33956v1",
+        "title": "The role of hierarchy in Galactic molecular clouds",
+        "updated": "2026-11-25T08:18:06.000Z",
+        "published": "2026-11-25T08:18:06.000Z",
+        "summary": "To probe the role of hierarchical gas structures in massive star formation, we statistically analyzed 13 Galactic massive star-forming regions using FUGIN CO survey data. Applying a non-binary dendrogram to the position-position-velocity data, we classified the extracted structures into trunks, internal leaves (the densest substructures within trunks), and isolated structures, and compared their properties with an analysis of variance controlling for regional differences. In representative regions, the trunks correspond to morphologies such as filaments and hub-filament systems, or to kinematic signatures of structure-forming events such as cloud-cloud collisions. Across the sample, the trunks are extended, massive, and strongly bound reservoirs, while the leaves are significantly more massive, denser, and more tightly bound than isolated structures of similar spatial scale. Using YSOs and Hi-GAL clumps, we find that the leaves have a lower low-mass star formation efficiency than isolated structures, whereas their clump formation efficiency is comparable. At a fixed gas mass, the leaves show no higher low-mass star formation efficiency than isolated structures but convert a larger fraction of their gas into dense clumps. We interpret these contrasts, together with inward gas motions in the position-velocity diagrams, as indicating that the deep potential of the trunks sustains continuous accretion onto the leaves and promotes mutual interactions among them. These processes may raise the characteristic fragmentation mass, as theoretically expected for a dynamically accreting medium, so that a larger fraction of the gas forms massive clumps without a corresponding increase in low-mass star formation. Our single-epoch data constrain only these structural contrasts, but indicate that the gas available for massive star formation is organized on scales larger than a single core.",
+        "authors": [
+            {
+                "name": "Kotora Sasaki"
+            },
+            {
+                "name": "Nario Kuno"
+            },
+            {
+                "name": "Hajime Fukushima"
+            },
+            {
+                "name": "Shingo Nozaki"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.33956"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.26683v1",
+        "title": "Water-ice formation in Ophiuchus follows the local irradiation",
+        "updated": "2026-11-19T19:00:02.000Z",
+        "published": "2026-11-19T19:00:02.000Z",
+        "summary": "Water ice only appears on interstellar dust grains beyond a certain depth into a molecular cloud. This depth has so far been quoted as one extinction threshold per cloud. We measured the threshold along 43009 sightlines through the Ophiuchus cloud with the ice color-excess method, which converts archival WISE and Spitzer photometry of background stars into the peak optical depth of the 3 $μ$m water-ice band. We sorted the sightlines by the 12 $μ$m surface brightness of the cloud at fixed extinction, a proxy for the ultraviolet field that excites the polycyclic aromatic hydrocarbons at the cloud surface. The onset of ice formation lies at higher extinction toward sightlines with brighter 12 $μ$m emission, ranging from $A_{K_S}^{\\rm th} = 0.67$ to $1.15$ mag. It increases by 0.58 to 0.90 mag in $A_{K_S}$ per factor of ten in 12 $μ$m brightness, depending on the adopted reddening coefficient. Because the 12 $μ$m-bright and -faint sightlines lie in different parts of the cloud, we repeated the comparison within each of the five subregions, and four of the subregions show the same trend. The trend also persists among sightlines with a similar amount of diffuse material around them. A later onset in more strongly irradiated gas is expected from photodesorption by external ultraviolet light, although a comparison of its size with models requires a calibration of the 12 $μ$m brightness against the strength of the field. The extinction at which water ice appears thus varies with the local environment, which complicates comparisons between clouds. Photometric ice maps resolve this variation across entire clouds, and the SPHEREx and JWST ice surveys can test it spectroscopically.",
+        "authors": [
+            {
+                "name": "Stefan Meingast"
+            },
+            {
+                "name": "Zhetai Cao"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.26683"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.21400v1",
+        "title": "OGHReS: Discovery of a giant hub-filament system at the edge of the Galactic molecular disc",
+        "updated": "2026-11-16T16:52:41.000Z",
+        "published": "2026-11-16T16:52:41.000Z",
+        "summary": "We present the discovery and characterisation of G195.65$-$0.10 (also known as the $λ$-complex), a giant hub-filament system identified by the Outer Galaxy High Resolution Survey (OGHReS). The complex contains 61 spatially and kinematically coherent HiGAL clumps with a mean velocity of $V_{\\rm LSR}=32.85$ km/s and a velocity dispersion between clumps of 1.97 km/s. A $Gaia$ parallax measurement of the central emission-line star MWC 137 associated with an embedded cluster gives a heliocentric distance of 5.2$^{+0.8}_{-0.6}$ kpc, placing the complex at a Galactocentric radius of 13.2 kpc. The molecular structure spans approximately $35\\times63$ pc and contains $\\sim 1.6\\times10^{5}$ M$_\\odot$ of molecular gas, including $\\sim 5 \\times 10^{4}$ M$_\\odot$ in dense clumps. The molecular emission is organised into three prominent velocity-coherent filaments that converge on a dense central hub. Of the associated clumps, 16 are protostellar and 45 are gravitationally bound but currently starless. The protostellar clumps are significantly more concentrated towards the hub than the starless population, with median projected offsets of 6.65 and 15.83 pc, respectively. Moreover, the luminosity-to-mass ratio of the protostellar clumps decreases significantly with increasing distance from the hub, indicating that the most evolutionarily advanced sources are preferentially located in the central region. These results reveal a systematic concentration of dense gas and increasingly evolved star formation towards the hub, with organised large-scale gas motions throughout the filamentary network. The $λ$-complex therefore provides an unprecedented laboratory to understand hierarchical and high-mass star formation in the outer Galactic disc.",
+        "authors": [
+            {
+                "name": "J. S. Urquhart"
+            },
+            {
+                "name": "A. Y. Yang"
+            },
+            {
+                "name": "M. A. Thompson"
+            },
+            {
+                "name": "C. Koenig"
+            },
+            {
+                "name": "D. Colombo"
+            },
+            {
+                "name": "W. -J. Kim"
+            },
+            {
+                "name": "A. Giannetti"
+            },
+            {
+                "name": "A. Karska"
+            },
+            {
+                "name": "F. Wyrowski"
+            },
+            {
+                "name": "M. Figueira"
+            },
+            {
+                "name": "T. J. T. Moore"
+            },
+            {
+                "name": "L. K. Morgan"
+            },
+            {
+                "name": "Enrique Vázquez-Semadeni"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.21400"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.39350v1",
+        "title": "Molecular Gas Kinematics and Converging Motions in the Filamentary Cloud Hosting G8.14+0.23",
+        "updated": "2026-11-29T05:13:10.000Z",
+        "published": "2026-11-29T05:13:10.000Z",
+        "summary": "To investigate massive star formation (MSF), we present an observational study of an elongated filamentary structure (EFS; extent $>$15 pc) hosting the G8.14+0.23 HII region (d $\\sim$3.0 kpc), infrared dark features, clusters of young stellar objects (YSOs), and ongoing MSF. New APEX $^{12}$CO(2--1), $^{13}$CO(2--1), and C$^{18}$O(2--1) observations (beam size $\\sim$25$''$--28$''$) are combined with archival infrared-to-radio data to investigate the molecular-gas distribution and kinematics. The integrated-intensity maps reveal a filamentary molecular cloud spatially consistent with the EFS, while the H$_2$ column density derived from C$^{18}$O(2--1) yields a total cloud mass of $\\sim$10$^{5}$ $M_{\\odot}$. Two prominent molecular components are identified toward the EFS in position-position-velocity space. Toward the dark-feature region, they are separated by $\\sim$2.4 km s$^{-1}$ and exhibit coherent spatial evolution in the channel maps and position-velocity diagrams, with increasing spatial association toward their overlapping region. These characteristics are consistent with possible low-velocity converging motions and molecular-gas assembly within the larger molecular reservoir. Mid-infrared images (resolution $\\sim$6$''$) toward the dark-feature region in the EFS, reveal at least three compact infrared features, surrounded or approached by filamentary structures and associated with YSO clusters, indicating localized star formation within the EFS. In contrast, the G8.14+0.23 HII region exhibits a broad velocity spread and a circular velocity structure, consistent with expansion and stellar-feedback influence. Overall, the EFS contains organized, velocity-coherent molecular-gas structures and localized star formation, with possible large-scale gas assembly through low-velocity converging motions and feedback-driven restructuring of the molecular gas around the HII region.",
+        "authors": [
+            {
+                "name": "L. K. Dewangan"
+            },
+            {
+                "name": "O. R. Jadhav"
+            },
+            {
+                "name": "I. I. Zinchenko"
+            },
+            {
+                "name": "D. K. Ojha"
+            },
+            {
+                "name": "L. E. Pirogov"
+            },
+            {
+                "name": "A. K. Maity"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.39350"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.37900v1",
+        "title": "From Dense Cores to Young Stars: The Ages, Velocities, and Dynamics of $ρ$ Ophiuchi",
+        "updated": "2026-11-27T18:45:14.000Z",
+        "published": "2026-11-27T18:45:14.000Z",
+        "summary": "The $ρ$ Ophiuchi star forming complex ($ρ$ Oph) is one of the nearest and most active sites of ongoing star formation, comprising multiple clouds and substructures differentially exposed to stellar feedback, making it a prime case study for feedback-driven compression, sequential star formation, and cloud-cloud interactions shaping diverse stellar populations. We present a demographic and kinematic study of $ρ$ Oph, combining catalogs of protostars, dense cores, and pre-main-sequence stars into a unified catalog spanning 17 subregions, and some of the regions, like L1689 and L1688, are decomposed into on- and off-cloud components. Using protostellar class lifetimes and isochronal fitting, we derive ages across the complex, revealing a west-to-east gradient spanning ~1-8 Myr, with off-cloud populations typically older by $\\sim1$ Myr. Using transverse velocities and dynamical traceback, we find that compression arcs within L1688 identified by previous work are kinematically distinct and may be remnants of separate star formation episodes. Similar ages but distinct kinematics within the arcs suggest an ongoing collision, potentially contributing to more star formation and the large stellar population of $ρ$ Oph. More broadly, heterogeneous velocity patterns across the complex suggest that feedback, cloud-cloud interactions and local cloud structure collectively shape its dynamical evolution. These results suggest a single, feedback-driven sequence is insufficient for the dynamical complexity of environments like $ρ$ Oph.",
+        "authors": [
+            {
+                "name": "Sharone E. Abhilash"
+            },
+            {
+                "name": "Ronan Kerr"
+            },
+            {
+                "name": "Alexandre Roman Lopes"
+            },
+            {
+                "name": "Sergio Sánchez-Sanjuán"
+            },
+            {
+                "name": "Lisa Prato"
+            },
+            {
+                "name": "Travis A. Rector"
+            },
+            {
+                "name": "José G. Fernández-Trincado"
+            },
+            {
+                "name": "Richard R. Lane"
+            },
+            {
+                "name": "Keivan G. Stassun"
+            },
+            {
+                "name": "Marina Kounkel"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.37900"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.30730v2",
+        "title": "The system initial mass function of Orion OB1b from probabilistic Gaia DR3 memberships",
+        "updated": "2026-12-01T12:43:37.000Z",
+        "published": "2026-11-23T14:12:14.000Z",
+        "summary": "[ABRIDGED] Context: Whether the initial mass function (IMF) varies with environment remains a central question in star formation. The multiple populations of Orion OB1b provide an ideal laboratory to test possible IMF variations. Aims: We aim to characterise the stellar populations of Orion OB1b by identifying its constituent groups, assigning membership probabilities to individual sources, and determining their IMFs. Methods: Using Gaia DR3 astrometry and photometry, we identified stellar groups through clustering analysis and assigned membership probabilities with a probabilistic mixture model. Stellar masses were derived from extinction-corrected photometry using pre-main-sequence evolutionary models. Results: We identified eight kinematically distinct groups and a non-clustered population, deriving ages and IMFs spanning ${\\sim}0.08$--$10\\,M_\\odot$ for six groups, all consistent with being gravitationally unbound. Each IMF was fitted with a lognormal distribution below $1M_\\odot$ and a power law above. The high-mass regime is statistically indistinguishable across all groups, while four groups also exhibit consistent IMFs over the full mass range. The remaining two groups show differences that may reflect membership uncertainties rather than intrinsic IMF variations. The combined IMF is characterised by $m_c=0.27^{+0.02}_{-0.02},M_\\odot$, $σ=0.45^{+0.03}_{-0.03}$, and $Γ=1.85^{+0.16}_{-0.14}$. The non-clustered population exhibits a broader and more uncertain IMF, although residual field contamination cannot be ruled out. Conclusions: Our results support previous evidence for the complex internal structure of OB1b. The IMF in OB1b appears broadly consistent across its kinematically distinct groups and compatible with other young populations in Orion.",
+        "authors": [
+            {
+                "name": "Rodrigo Cabral"
+            },
+            {
+                "name": "Juan José Downes"
+            },
+            {
+                "name": "Rafael Bertolotto-Stefanelli"
+            },
+            {
+                "name": "Genaro Suárez"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.30730"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.09588v1",
+        "title": "SQUALO II: Probing Accretion Through CO Molecular Outflows in Massive Star-forming Clumps",
+        "updated": "2026-11-06T15:22:12.000Z",
+        "published": "2026-11-06T15:22:12.000Z",
+        "summary": "Molecular outflows probe protostellar accretion and mass transfer from clump scales to forming stars. We present an ALMA study of CO (J=2-1) outflows toward 13 massive clumps from the SQUALO sample, spanning a broad evolutionary range and exhibiting clump-scale infall. We identify 51 high-velocity CO lobes associated with 31 outflow systems and derive their physical and dynamical properties assuming local thermodynamic equilibrium. Outflow inferred accretion rates are typically 10$^{-5}$--10$^{-3}$ Msun/yr, consistent with active massive star formation. The maximum outflow velocity shows little dependence on candidate driving-core mass, indicating that it is not a reliable tracer of protostellar mass in clustered environments. Outflow momentum flux correlates positively with clump surface density, whereas accretion rate shows a tentative, statistically nonsignificant decrease with increasing virial parameter. Total outflow inferred accretion rate shows a tentative positive relation with clump-scale infall rate but remains systematically lower, suggesting that the detected outflows represent only part of the large-scale mass flux. The clump L/M ratio moderately anticorrelates with projected outflow length, although projection, observational limitations, and the embedded source population prevent a unique evolutionary interpretation. Together with the continuum derived fragmentation properties, our results show that compact cores embedded within infalling clumps drive the outflows. The tentative relation between clump-scale infall and protostellar accretion suggests a possible connection across these scales, although our observations do not directly trace mass transfer from filaments to individual protostars.",
+        "authors": [
+            {
+                "name": "S. Mercimek"
+            },
+            {
+                "name": "G. A. Fuller"
+            },
+            {
+                "name": "A. Traficante"
+            },
+            {
+                "name": "T. Pillai"
+            },
+            {
+                "name": "A. Nucara"
+            },
+            {
+                "name": "W. -A. Chen"
+            },
+            {
+                "name": "D. Walker"
+            },
+            {
+                "name": "L. Testi"
+            },
+            {
+                "name": "M. Benedettini"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.09588"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.03450v1",
+        "title": "A Physics Informed Neural Network Approach to Decipher Environmental Confinement of Molecular Clouds in the Third Galactic Quadrant",
+        "updated": "2026-11-02T16:58:45.000Z",
+        "published": "2026-11-02T16:58:45.000Z",
+        "summary": "Recent high-sensitivity and high-resolution surveys of the Third Galactic Quadrant [$219.75 \\leq l \\leq 229.75$ and $-5.25 \\leq b \\leq 5.25$], such as the Milky Way Imaging Scroll Painting ( MWISP) survey, have revealed a significant population of molecular clouds (MCs) that appear virially unbound ($α_{vir} > 2$) according to traditional isolated MC models. However, these apparently unstable cloud structures are actually found long-lived and actively undertaking star formation. This inconsistency presents a Virial Paradox. In the present work, we employ a Physics-Informed Neural Network (PINN) to address this discrepancy by re-evaluating the stability of 2,091 MCs . Unlike traditional machine learning, our PINN model embeds the complete Eulerian Virial Theorem including external surface pressure support ($P_{ext}$) directly into the network's loss function. This model autonomously discovers a global Galactic pressure field that scales inversely with vertical height ($|z|$) and Galactocentric radius ($R_{GC}$), consistent with the properties of the Galactic Flare. By incorporating this AI-derived pressure support, we demonstrate a dramatic shift in the stability census: 99.9$\\%$ of previously thought unbound clouds are found to be in a state of pressure confined equilibrium ($α_{AI} \\leq 2$). Furthermore, we find a robust log-log correlation ($R = 0.64$) between our corrected stability parameter and the star formation rate (SFR). This correlation provides independent physical validation that environmental confinement is a primary regulator of star forming efficiency in the outer Galaxy.",
+        "authors": [
+            {
+                "name": "Ashok Mondal"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.03450"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.09871v1",
+        "title": "Multi-phase Carbon Structure and Dynamics in NGC 6334: Insights from CO, [C I], and [C II]",
+        "updated": "2026-11-06T18:48:43.000Z",
+        "published": "2026-11-06T18:48:43.000Z",
+        "summary": "We present high-angular and velocity resolution observations of the emission lines of [CII] at 158 micron, [CI] at 609 micron, and the 12CO and 13CO (J=3-2) transitions toward the central region of NGC 6334, providing a detailed multi-phase view of carbon in this massive star-forming complex. By combining morphology and spatial scales information, kinematics, line profiles, and line ratio analyses, we quantify the distribution and physical state of ionized and atomic carbon, and carbon in its molecular form in CO. [CII] emission is the most extended, permeates the mapped region and is dynamically complex, while 13CO is compact and quiescent, and 12CO and [CI] occupy intermediate regimes connecting dense regions to transitional diffuse layers. We interpret these emission distributions such that the brightest [CII] emission traces photodissociation regions (PDRs) close to the H II region bubbles located along the central filament, while the extended [CII] emission arises from the more diffuse warm gas, indicating either cloud formation or dispersal processes. Remarkably, the [CI] is more extended than the 13CO, but less than [CII] and may probe the gas velocity structure resulting from colliding flows or cloud-cloud collisions. Line ratios involving [CII], such as [CII]/[CI] or [CII]/CO are systematically high, revealing widespread diffuse emission and localized UV-illuminated surfaces. Line ratio analysis and K-means clustering of [CI]/13CO versus dust continuum (cold 870 micron and warm 70 micron) emission reveal stratified chemical structure that UV photons penetrate deeply into the clumpy ridge (Av~18), suggesting a porous PDR. These results together depict that NGC 6334 is a clumpy, feedback-dominated PDR ridge with coexisting carbon phases, where [CI] and [CII] also trace dynamical processing through multiple velocity components linked to cloud-cloud collisions.",
+        "authors": [
+            {
+                "name": "S. Neupane"
+            },
+            {
+                "name": "F. Wyrowski"
+            },
+            {
+                "name": "N. Schneider"
+            },
+            {
+                "name": "A. G. G. M. Tielens"
+            },
+            {
+                "name": "R. Simon"
+            },
+            {
+                "name": "J. S. Urquhart"
+            },
+            {
+                "name": "R. Güsten"
+            },
+            {
+                "name": "M-Y. Lee"
+            },
+            {
+                "name": "D. Russeil"
+            },
+            {
+                "name": "G. Garay"
+            },
+            {
+                "name": "R. Higgins"
+            },
+            {
+                "name": "K. M. Menten"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.09871"
+    },
+    {
+        "id": "http://arxiv.org/abs/2610.40049v2",
+        "title": "Can the $\\sim 5$ kpc starburst ring in the Milky Way create the eROSITA bubbles?",
+        "updated": "2026-11-11T11:10:07.000Z",
+        "published": "2026-10-29T13:45:10.000Z",
+        "summary": "eROSITA bubbles (eRBs) in our Galaxy are thought to be due to the energy injection by the central star-forming region or the central supermassive black hole. Identifying the origin of these bubbles is crucial in constraining the origin of the Fermi Bubbles and the nature of the Galactic feedback. However, some recent opinions suggest that the eRBs may not even have been produced by any central source, but rather a result of a star-formation ring at $R\\sim 5$ kpc. In this letter, we perform detailed hydrodynamic simulations to refute that claim and show that such a ring of star formation alone is not able to produce the symmetric eROSITA bubbles - one needs a compact energy injection from the Galactic Center to produce these bubbles. Our study, therefore, suggests that the eROSITA bubbles truly represent the nuclear outflow from our Galaxy.",
+        "authors": [
+            {
+                "name": "Mukesh Singh Bisht"
+            },
+            {
+                "name": "Kartick C. Sarkar"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2610.40049"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.26804v1",
+        "title": "The Effect of Dust Grain Growth and Stellar Metallicity on Gas Giant Planet Formation by Disk Instability",
+        "updated": "2026-11-19T20:47:21.000Z",
+        "published": "2026-11-19T20:47:21.000Z",
+        "summary": "The formation of gas giant planets by the gas disk gravitational instability (GDGI) mechanism depends sensitively on the thermodynamics of the protoplanetary disk gas: disk gas must be able to cool on orbital timescales for dense clumps to become gravitationally unstable and contract to form protoplanets. Since disk cooling is regulated by the opacity of the dust grains embedded in the gas, the properties of these dust grains are critical for the GDGI mechanism. Grain growth to larger sizes than assumed in traditional opacity models for solar metallicity, as well as protostars with sub-solar metallicity, should have lower opacity disks that are more conducive to planet formation by GDGI. Here we use a three dimensional radiative hydrodynamics and gravitation code to compute the evolution of the GDGI in $0.091 M_\\odot$ disks with varied initial minimum values (1.3 to 2.7) of the Toomre criterion orbiting solar-mass protostars. Three sets of eight models are computed: one with the standard opacity, and two more with the opacity reduced by arbitrary factors of 10 or 100. As expected, the reduced opacity models result in enhanced disk fragmentation by the GDGI and the production of more self-gravitating clumps than the standard opacity models. Nevertheless, all three opacities form similar self-gravitating clumps at this early phase of clump evolution, with masses of 0.2 to 0.7 $M_{Jup}$ and semimajor axes between 6 and 13 au. Significant dust grain growth should enhance the ability of the GDGI to form protoplanets around super-solar metallicity protostars.",
+        "authors": [
+            {
+                "name": "Alan P. Boss"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.26804"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.32221v1",
+        "title": "The evolution of discs and the epoch of formation of giant planets around low-mass stars",
+        "updated": "2026-11-24T09:06:13.000Z",
+        "published": "2026-11-24T09:06:13.000Z",
+        "summary": "Large-grain depletion in the inner discs of young stellar systems provides a potential observational signature of dust filtration by forming giant-planet cores. In a previous study, we found that $0.50\\pm0.10$ of prominent protoplanetary discs around solar-type stars ($0.7$--$1.5$ M$_\\odot$) with ages of 2--8~Myr show evidence for a depletion of large grains inside the snow line. Such a depletion may arise when a sufficiently massive planetary core acts as a barrier to the inward drift of large grains, filtering them from the inner disc. If this interpretation is correct, the frequency of dust-filtration signatures should decrease towards lower stellar masses, in accordance with the lower occurrence rate of giant planets around low-mass stars. Extending our analysis to lower-mass stars, we found that only $0.09\\pm0.09$ of discs around stars with masses of $0.30$--$0.58$ M$_\\odot$, corresponding to the progenitors of main-sequence early M-type stars, show evidence of grain filtration. This fraction is lower than that measured for solar-type stars and is consistent with the lower frequency of giant planets around M-type stars. We also found that discs exhibiting evidence of filtration tend to have relatively massive outer dust reservoirs, with dust masses exceeding $20$ M$_\\oplus$. Conversely, the absence of filtration signatures in lower-mass discs suggests that Neptune-mass and lower-mass planets, despite being common around low-mass stars, may generally be unable to filter large grains efficiently.",
+        "authors": [
+            {
+                "name": "Raffaele Gratton"
+            },
+            {
+                "name": "Elisabetta Rigliaco"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.32221"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.08484v1",
+        "title": "Evolution of Dust In Protoplanetary Disks With Magnetized Winds",
+        "updated": "2026-11-05T18:59:31.000Z",
+        "published": "2026-11-05T18:59:31.000Z",
+        "summary": "Observations and theory increasingly indicate that protoplanetary disks are weakly turbulent, implying that magnetized disk winds may dominate their angular momentum transport and long-term evolution. Yet dust evolution in wind-dominated disks remains poorly understood, despite its importance for planet formation. In particular, whether wind-dominated disk evolution can create regions with enhanced dust-to-gas mass ratios that enable planetesimal formation via the streaming instability is unclear. We build a parametric hybrid disk evolution model that includes turbulent accretion, wind-driven accretion, and wind-driven mass loss to investigate dust evolution in magnetized protoplanetary disks. We employ this model to carry out a parameter study in which the initial total accretion rate, the wind-driven mass loss rate, and the turbulence strength are varied. We find that although wind-dominated disks are more favorable to dust growth and concentration than turbulence-dominated disks, conditions suitable for the streaming instability arise only within the inner few au and only under the most extreme conditions: very weak turbulence ($α_\\text{turb} = 10^{-5}$) where magnetized winds drive most of the accretion ($\\dot{M}_\\text{acc,tot} \\simeq \\dot{M}_\\text{wind,acc}$), and wind-driven mass loss comparable to the accretion rate ($\\dot{M}_\\text{wind,outflow} \\simeq \\dot{M}_\\text{acc,wind}$). Our results therefore imply that, beyond the inner few au, the parametric wind-driven evolution models considered in the literature do not by themselves produce conditions suitable for planetesimal formation via the streaming instability, motivating more physically complete models in which spontaneous, long-lived dust traps can arise.",
+        "authors": [
+            {
+                "name": "Olcay Goksu"
+            },
+            {
+                "name": "Ralph Pudritz"
+            },
+            {
+                "name": "Timmy Delage"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.08484"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.16805v1",
+        "title": "Radiative Transfer Modeling of Multi-Shell Molecular Outflows in the Class 0 Protostar IRAS 15398-3359",
+        "updated": "2026-11-12T13:43:38.000Z",
+        "published": "2026-11-12T13:43:38.000Z",
+        "summary": "Recent high-angular-resolution observations of protostellar outflows have revealed complex spatial and velocity structures that are difficult to describe with a single shell. We have investigated the primary outflow of the Class 0 protostar IRAS 15398$-$3359 in the H$_2$CO and CS emission observed with ALMA and identified four shell-like components, which trace the cavity walls of the more extended CO outflows. Non-LTE radiative-transfer calculations of H$_2$CO and synthetic ALMA observations of the three-dimensional model show that a common ellipsoidal geometrical form and Hubble-law-like velocity field can broadly reproduce the channel-map and position--velocity structures of the identified shells when the geometry, spatial configuration, and kinematics of each shell are allowed to vary independently. The kinematic timescales and inclination angles of the inner and outer shells are $\\sim$1000 yr ($19^\\circ$ and $15^\\circ$) and $\\sim$750 yr ($5^\\circ$ and $8^\\circ$), respectively. The momentum injection rate of the outer bipolar pair is approximately 2.2 times that of the inner pair. The inferred $\\dot{M}_{\\rm wind}/\\dot{M}_{\\rm acc}$ ratios are $0.7$--$3\\%$ and $2$--$7\\%$ for the inner and outer shells. The observed shell-to-shell differences suggest episodicity of the mass ejection events, where the strength and direction of the outflow activity may vary over short timescales of order $10^2$--$10^3$ yr.",
+        "authors": [
+            {
+                "name": "Yushi Ishizuka"
+            },
+            {
+                "name": "Shigehisa Takakuwa"
+            },
+            {
+                "name": "Kazuya Saigo"
+            },
+            {
+                "name": "Jinshi Sai"
+            },
+            {
+                "name": "Shu Ishibashi"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.16805"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.12594v1",
+        "title": "Investigating the timescales traced by dynamical ages in young stellar systems",
+        "updated": "2026-11-09T15:43:34.000Z",
+        "published": "2026-11-09T15:43:34.000Z",
+        "summary": "Stars form in clustered environments, and then the stars may congregate into star clusters. The timescale on which individual stars form is not necessarily the same as the timescale on which star clusters assemble. Therefore, developing methods to probe these different timescales is a crucial part of understanding star cluster assembly and early evolution. Dynamical ages can be constructed from the kinematics of individual stars in clusters in the solar neighborhood using Gaia data. Using a star formation simulation, we test five different dynamical age methods. We divide dynamical ages into two approaches: methods which trace the size evolution of the cluster, and methods which trace the trajectories of individual stars. We confirm that size methods cannot accurately derive ages in bound clusters whereas methods tracing individual stars can be applied to both bound and unbound systems. We find that different dynamical age methods trace different epochs of star cluster formation and assembly: The method using stars with the oldest traceback ages provides an upper limit on stellar ages and the method using the median traceback ages is the best proxy for isochronal ages. Methods which trace the size evolution of the cluster best trace the onset of cluster expansion. Our work suggests that the median traceback time of stars moving away from the cluster provides the most reliable proxy for isochronal age, and that this method can be applied to any expanding system.",
+        "authors": [
+            {
+                "name": "Isabella Armstrong"
+            },
+            {
+                "name": "Alison Sills"
+            },
+            {
+                "name": "Claude Cournoyer-Cloutier"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.12594"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.21962v1",
+        "title": "A Catalog of Young Stellar Objects in the Lagoon Nebula",
+        "updated": "2026-11-16T22:42:47.000Z",
+        "published": "2026-11-16T22:42:47.000Z",
+        "summary": "M8, the Lagoon Nebula, has been known for more than 100 years as a region forming stars. It is (in projection) very close to if not in the Galactic Bulge. As a result, the source surface density is very high and source confusion is a substantial challenge. Because of the location, there have been many surveys that serendipitously observed M8, in addition to studies specifically targeting it. But to this point, there has been no effort to resolve source confusion across all the existing catalogs, spanning many different wavelengths, sensitivities, and spatial resolutions. We have done all of this source reconciliation, and present the merged catalog here. The net result is 3019 YSOs with largely photometric data and/or YSO selection from ~50 different origins, primarily ranging from $g$-band through 25 um, but with a significant number of X-ray sources, and some data of limited sensitivity out through 70-450 um. The catalog includes several flags that enable users to select, e.g., the YSOs that have been identified as young by the most studies, or the YSOs with the most multi-wavelength counterparts, or the ones with the clearest IR excesses. We use this catalog in a companion paper; it will also be of use in, e.g., future SPHEREx and Roman work.",
+        "authors": [
+            {
+                "name": "L. M. Rebull"
+            },
+            {
+                "name": "L. Venuti"
+            },
+            {
+                "name": "A. M. Cody"
+            }
+        ],
+        "categories": [
+            "astro-ph.SR",
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.SR",
+        "idShort": "2611.21962"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.12655v1",
+        "title": "Testing Models of Disk Formation and Gravito-Viscous Evolution Against Observations of Young Protoplanetary Disks",
+        "updated": "2026-11-09T16:24:07.000Z",
+        "published": "2026-11-09T16:24:07.000Z",
+        "summary": "Young protoplanetary disks have received increasing attention in recent years, due to observations revealing the presence of substructures in disks younger than one million years, suggesting that planet formation may begin earlier than previously thought. Other recent observations have provided new insights into the evolution of gas and dust in these early stages, enabling comparisons with evolved Class II disks. Yet the physical processes governing the earliest stages of disk evolution remain poorly understood. In this paper, we present two-dimensional thin-disk hydrodynamical simulations of the formation and early evolution of protoplanetary disks, under the influence of self-gravity and turbulent viscosity alone. We explore various properties of disks forming from the collapse of clouds with a range of initial masses and we compare our results with surveys of protoplanetary disks across multiple evolutionary stages. Our simulations broadly reproduce key observational constraints, including the mm fluxes of Class 0 disks and the dust disk radii of later stages. However, our models do not explain the observed gas and dust disk masses of Class I and II disks: while they account for the most massive observed disks, they fail to reproduce the least massive ones. We discuss that simulations incorporating the influence of the star-forming environment might be needed to resolve this discrepancy.",
+        "authors": [
+            {
+                "name": "Fabiola Antonietta Gerosa"
+            },
+            {
+                "name": "Paola Pinilla"
+            },
+            {
+                "name": "Eduard I. Vorobyov"
+            },
+            {
+                "name": "James McKevitt"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.12655"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.36002v1",
+        "title": "ALOHA IRDCs molecular line follow-up: II. Multi-tracer infall profile parameters",
+        "updated": "2026-11-26T12:28:55.000Z",
+        "published": "2026-11-26T12:28:55.000Z",
+        "summary": "We investigate infall signatures towards 56 clumps in the ALOHA IRDCs sample using single-pointing W-band observations from the Yebes 40-m telescope. The spectra cover three optically thick infall tracers, H$_2$CO, HCO$^+$, and HNC, together with the optically thinner lines H$^{13}$CO$^+$ and HN$^{13}$C. We identify 37 clumps as infall candidates in at least one tracer, corresponding to 49 self-absorbed blue-asymmetric profiles: 6 in H$_2$CO, 22 in HCO$^+$, and 21 in HNC. Two radiative-transfer-model-free approaches are used. First, we apply Fuller's measurements to self-absorbed spectra, characterising the blue-to-red peak contrast, peak separation, profile width, and absorption-dip depth. Secondly, we use the normalised velocity difference, $δV$, and the blue excess, $E$, to quantify the population-level preference for blue-asymmetric emission. HCO$^+$ shows the strongest median self-absorbed morphology, with the largest median peak contrast and deepest absorption dips. HNC gives the strongest statistical blue excess, with $E=0.30$, followed by HCO$^+$ with $E=0.26$. Comparisons with NH$_2$D detections and H$_2$O maser associations do not show a systematic enhancement of blue excess on either cold-gas chemistry or embedded activity. Instead, the observed differences in blue asymmetry appear more strongly associated with tracer choice, opacity, excitation, and beam-averaged velocity structure than with the adopted NH$_{2}$D or H$_{2}$O-maser groupings. The prominent HCO$^+$ and HNC blue excesses indicate that nearby, high-density ALOHA IRDCs provide a promising sample for investigating candidate inward motions during the early mass-assembly phase of massive star formation.",
+        "authors": [
+            {
+                "name": "Jinjin Xie"
+            },
+            {
+                "name": "Jarken Esimbek"
+            },
+            {
+                "name": "Qian-Ru He"
+            },
+            {
+                "name": "Yan Duan"
+            },
+            {
+                "name": "Gary A. Fuller"
+            },
+            {
+                "name": "Nicolas Peretto"
+            },
+            {
+                "name": "Glenn J. White"
+            },
+            {
+                "name": "Xue-Peng Chen"
+            },
+            {
+                "name": "Chang Won Lee"
+            },
+            {
+                "name": "Ruili Wang"
+            },
+            {
+                "name": "Xindi Tang"
+            },
+            {
+                "name": "Wenjin Yang"
+            },
+            {
+                "name": "Christian Henkel"
+            },
+            {
+                "name": "Zhiyuan Ren"
+            },
+            {
+                "name": "Hauyu Baobab Liu"
+            },
+            {
+                "name": "Long-Fei Chen"
+            },
+            {
+                "name": "Willem A. Baan"
+            },
+            {
+                "name": "David Eden"
+            },
+            {
+                "name": "Jianjun Zhou"
+            },
+            {
+                "name": "Ken'ichi Tatematsu"
+            },
+            {
+                "name": "Yaoting Yan"
+            },
+            {
+                "name": "Patricio Sanhueza"
+            },
+            {
+                "name": "Kee-Tae Kim"
+            },
+            {
+                "name": "Yuxin He"
+            },
+            {
+                "name": "Huei-Ru Vivien Chen"
+            },
+            {
+                "name": "Yongxiong Wang"
+            },
+            {
+                "name": "Gordon MacLoed"
+            },
+            {
+                "name": "Andrej Sobolev"
+            },
+            {
+                "name": "Dmitry A. Ladeyschikov"
+            },
+            {
+                "name": "Maria Jesus Jimenez Donaire"
+            },
+            {
+                "name": "Jingwen Wu"
+            },
+            {
+                "name": "Jifeng Xia"
+            },
+            {
+                "name": "Jiawei Liu"
+            },
+            {
+                "name": "Xin Lyu"
+            },
+            {
+                "name": "Di Li"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.36002"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.38181v1",
+        "title": "Discovery of Externally Irradiated \"Molecular Proplyds\" in the Low-FUV Upper Scorpius star-forming region",
+        "updated": "2026-11-27T19:03:11.000Z",
+        "published": "2026-11-27T19:03:11.000Z",
+        "summary": "External photoevaporation driven by UV radiation from massive stars is expected to affect a large fraction of protoplanetary disks, yet direct evidence has largely been confined to strongly irradiated environments (>1000~G$_0$). In nearby low-mass star-forming regions with weak UV fields (<100~G$_0$), where much of our understanding of planet formation has been established, external photoevaporation has only been inferred indirectly. We report the first direct detection of externally photoevaporating disks in this regime. We analyze archival JWST MIRI/IFU observations of 33 protoplanetary disks in the Upper Scorpius star-forming region and identify cometary H2 emission morphology around three systems, tracing H2 dissociation fronts tens to hundreds of au from the disks. The fronts point directly toward nearby early B-type stars, and the measured stellar proper motions rule out a bow-shock origin, establishing these systems as the weakest-FUV-proplyds identified to date. Two of the three host stars have masses <0.15 Msolar, suggesting enhanced susceptibility of disks around very low-mass stars to external photoevaporation. From spatially resolved H2 rotational-diagram fits, we estimate wind mass-loss rates of ~10$^{-9}$ Msolar/yr. The FRIEDv2 theoretical grid predicts comparable rates for several additional disks without detected fronts. We propose that 3D disk--star geometry may account for this difference: direct illumination of the weakly bound outer edge could drive mass loss more efficiently than surface illumination in weak FUV fields. These detections extend direct evidence for external photoevaporation to fields below 100~G$_0$ and establish spatially extended H2 emission as a powerful new diagnostic of this process in nearby star-forming regions.",
+        "authors": [
+            {
+                "name": "Naman S. Bajaj"
+            },
+            {
+                "name": "Andrew D. Sellek"
+            },
+            {
+                "name": "Rossella Anania"
+            },
+            {
+                "name": "Ilaria Pascucci"
+            },
+            {
+                "name": "Jinyoung Serena Kim"
+            },
+            {
+                "name": "Gregory J. Herczeg"
+            },
+            {
+                "name": "Richard Alexander"
+            },
+            {
+                "name": "Gabriele Cugno"
+            },
+            {
+                "name": "Sierra L. Grant"
+            },
+            {
+                "name": "Sophie C. Clark"
+            }
+        ],
+        "categories": [
+            "astro-ph.EP",
+            "astro-ph.GA",
+            "astro-ph.SR"
+        ],
+        "primaryCategory": "astro-ph.EP",
+        "idShort": "2611.38181"
+    },
+    {
+        "id": "http://arxiv.org/abs/2611.39041v1",
+        "title": "Protostellar Jets in Star Cluster Formation and Evolution: II. Gas Density and Temperature Distributions",
+        "updated": "2026-11-28T18:59:35.000Z",
+        "published": "2026-11-28T18:59:35.000Z",
+        "summary": "As stars are formed, they launch bipolar jets that perturb the surrounding area, helping determine the distribution of gas within their natal molecular cloud. This protostellar jet feedback is ubiquitous in star-forming regions. We hypothesize that protostellar jet feedback impedes star formation by substantially increasing the fraction of low-density, high-temperature gas in star-forming clouds. We test this hypothesis by comparing collapsing spherical gas clouds with and without jets, simulated using the numerical framework torch. We examine the probability distribution functions (PDFs) of the volume density, column density, and temperature in these simulations. From the volume density PDF we find that protostellar jets drive gas towards lower densities regardless of the effects of radiative or stellar-wind feedback, while the low-density regime of the column density PDFs is less responsive to jet influence. We also find that the high-density power-law tail in the PDFs produced by self-gravity becomes steeper with the inclusion of jets during active star formation. Using a temperature-density phase diagram, we identify an increased proportion of hot, diffuse gas when jets are present. Our hypothesis is supported by these results, showing that protostellar jets can provide significant prompt feedback against star formation within dense, star-forming clumps.",
+        "authors": [
+            {
+                "name": "Fred W. Javier"
+            },
+            {
+                "name": "Sabrina M. Appel"
+            },
+            {
+                "name": "Mordecai-Mark Mac Low"
+            }
+        ],
+        "categories": [
+            "astro-ph.GA"
+        ],
+        "primaryCategory": "astro-ph.GA",
+        "idShort": "2611.39041"
+    }
+]
