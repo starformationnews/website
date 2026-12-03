@@ -8,7 +8,7 @@ layout: newsletter
 image: "./header.webp" # TODO: Add an image. Be sure to credit it and add a URL. See instructions in README.md
 imageCredit: "ESO/T. Preibisch"  # TODO: Credit your image.
 imageURL: "https://www.eso.org/public/images/eso1208a/"  # TODO: Add source image url. e.g. "https://example.com/telescope/image_of_the_week_25"
-hidden: true  # Uncomment if you want to hide the post on the main site
+#hidden: true  # Uncomment if you want to hide the post on the main site
 ---
 We are pleased to see an increasing number of abstract submissions for the monthly newsletter! As a reminder, we can only accept abstracts submitted within **three months of their first appearance on arXiv**, and (for now) submission must be made via an **arXiv link or ID**.
 
